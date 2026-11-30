@@ -192,8 +192,8 @@
 | [dsh-ui-status-label](https://github.com/alingalingling/ui-status-label) | 用于 dsh Web 的可配置进行中轮次状态文本：常规设置行，以及用于聊天视图的 conversationStatus provider | [🔗](https://cordis.run/plugins/dsh-ui-status-label) |
 | [@huanlin/dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru) | DSH 插件，将 MinerU 文档解析工具开放给模型，并提供用于配置 API 基础 URL 的 Web UI 设置页面 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-mineru) |
 | [@openguardrails/dsh-tui](https://github.com/openguardrails/dsh-tui) | 面向DeepSeek Harness智能体的交互式pi-tui终端入口 | [🔗](https://cordis.run/plugins/openguardrails-dsh-tui) |
-| [@dsh-external/dsh-minigames](https://github.com/lhh010/dsh-minigames) | DSH Web UI 右侧小游戏面板：18 款离线小游戏，可扩展游戏注册表 | [🔗](https://cordis.run/plugins/dsh-external-dsh-minigames) |
 | [dsh-advisor](https://github.com/btspoony/dsh-advisor) | dsh 插件包，移植 omp advisor 子系统：采用每会话审查模型，观察主转录并注入按严重程度排序的建议（nit/concern/blocker） | [🔗](https://cordis.run/plugins/dsh-advisor) |
+| [@dsh-external/dsh-minigames](https://github.com/lhh010/dsh-minigames) | DSH Web UI 右侧小游戏面板：18 款离线小游戏，可扩展游戏注册表 | [🔗](https://cordis.run/plugins/dsh-external-dsh-minigames) |
 | [dsh-web-ui-notify](https://github.com/bill9109/dsh-web-ui-notify) | 适用于 DeepSeek Harness 审批、提问和回合完成的桌面通知——这样你在浏览其他标签页时，DSH 和你都不会干等着 | [🔗](https://cordis.run/plugins/bill9109-dsh-web-ui-notify) |
 | [@yejiming/dsh-gomoku](https://github.com/omdsh-dev/dsh-gomoku) | 为 dsh Web 界面开发的五子棋（五连珠）应用：提供 AI 走棋路线、模型目录及默认提示词（节点端），同时包含带棋盘的会话视图标签页（浏览器端） | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-gomoku) |
 | [@dsh-external/dsh-mobile](https://github.com/lehhair/dsh-mobile) | @dsh-external/dsh-mobile 是一款 DSH 移动端 Web UI 插件（PiUI 聊天分页模式）：窄屏下，默认三栏框架变为水平滚动吸… | [🔗](https://cordis.run/plugins/dsh-external-dsh-mobile) |
@@ -205,8 +205,8 @@
 | [@xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) | DSH 插件：在设置页可视化编辑系统提示词（deployment persona），支持实时预览与保存 | [🔗](https://cordis.run/plugins/xilin3-dsh-prompt-persona) |
 | [@dsh-external/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) | 适用于 DSH Web 的 Git 审查、终端和文件工作区面板 | [🔗](https://cordis.run/plugins/dsh-external-dsh-side-panel) |
 | [@deepseek-ai/dsh-deepresearch](https://github.com/havingautism/dsh-deepresearch) | 独立、证据优先的研究工作流，具备持久状态和自带网页视图 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-deepresearch) |
-| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [@dsh-external/dsh-plannotator](https://github.com/titanwings/dsh-plannotator) | DeepSeek Harness 的非官方 Plannotator 集成：可内联注释计划，并向等待中的编码代理返回结构化反馈 | [🔗](https://cordis.run/plugins/dsh-external-dsh-plannotator) |
+| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [@your-scope/dsh-plugin-template](https://github.com/omdsh-dev/plugin-template) | DeepSeek Harness 的独立 Cordis 插件模板 | [🔗](https://cordis.run/plugins/your-scope-dsh-plugin-template) |
 | [dsh-explain](https://github.com/yuezengwu/dsh-explain) | DSH学习模式插件，具备全局本地优先学习线程 | [🔗](https://cordis.run/plugins/dsh-explain) |
 | [deepseek-harness-tui](https://github.com/gxinxing/deepseek-harness-tui) | 用于 DeepSeek Harness (dsh) 的交互式终端聊天 TUI | [🔗](https://cordis.run/plugins/deepseek-harness-tui) |
