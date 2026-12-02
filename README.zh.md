@@ -89,6 +89,7 @@
 | [@deepseek-ai/dsh-tool-time](https://github.com/omdsh-dev/dsh-tool-time) | @deepseek-ai/dsh-tool-time DSH时间工具插件 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-time) |
 | [dsh-test-runner](https://github.com/suimi8/dsh-test-runner) | DSH 插件：结构化测试运行工具（test_run）——自动检测 vitest/jest/pytest/node:test，运行测试，为模型解析失败摘要 | [🔗](https://cordis.run/plugins/dsh-test-runner) |
 | [dsh-plugin-graph](https://github.com/erduotong/dsh-plugin-graph) | DeepSeek Harness 的 Web 设置界面：客户端插件的力导向关系图谱 — 展示依赖注入与插槽注册 | [🔗](https://cordis.run/plugins/dsh-plugin-graph) |
+| [dsh-plugin-pkgseek](https://github.com/web-casa/dsh-plugin-pkgseek) | PkgSeek 将 Linux 软件包、命令和 CVE 情报作为 DeepSeek Harness 原生工具提供 | [🔗](https://cordis.run/plugins/dsh-plugin-pkgseek) |
 | [dsh-plugin-rag](https://github.com/YYTbit/dsh-plugin-rag) | 面向 DeepSeek Harness 的本地知识库 RAG——索引项目文件并搜索相关上下文 | [🔗](https://cordis.run/plugins/dsh-plugin-rag) |
 | [dsh-custom-css](https://github.com/AnacondaKC/dsh-custom-css) | DSH WebUI 自定义 CSS 插件：共享样式、冲突保护与本地文件导入 | [🔗](https://cordis.run/plugins/dsh-custom-css) |
 | [@deepseek-ai/dsh-tool-diff](https://github.com/omdsh-dev/dsh-tool-diff) | DSH diff 工具：对文本/JSON/CSV/Markdown 进行结构化比较，生成统一差异并支持内存补丁验证 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-diff) |
@@ -99,7 +100,6 @@
 | [dsh-chrome](https://github.com/YJSoooooo/dsh-chrome) | DeepSeek Harness 的 Chrome 配置文件桥：通过 chrome_repl 工具、本地 HTTP 桥接器及配套的 WanJuan Chr… | [🔗](https://cordis.run/plugins/dsh-chrome) |
 | [dsh-model-selector](https://github.com/bitterSmilezzz/dsh-model-selector) | DeepSeek Harness model selector upgrade: one-level model & reasoning-effort p… | [🔗](https://cordis.run/plugins/dsh-model-selector) |
 | [dsh-plugin-manager](https://github.com/hrhgit/deepseek-harness-plugin-manager) | DeepSeek Harness (DSH) 和 Cordis 的 Web 插件管理器：用于检查、启用、禁用、分组与管理运行时插件 | [🔗](https://cordis.run/plugins/dsh-plugin-manager) |
-| [dsh-plugin-pkgseek](https://github.com/web-casa/dsh-plugin-pkgseek) | PkgSeek 将 Linux 软件包、命令和 CVE 情报作为 DeepSeek Harness 原生工具提供 | [🔗](https://cordis.run/plugins/dsh-plugin-pkgseek) |
 | [dsh-plugin-vision-toolkit](https://github.com/YYTbit/dsh-plugin-vision-toolkit) | DeepSeek Harness 的视觉工具包——为纯文本代理提供 glance、ground、detect、crop 命令行工具，以理解图像 | [🔗](https://cordis.run/plugins/dsh-plugin-vision-toolkit) |
 | [dsh-side-panel](https://github.com/XYZ1024-alt/dsh-side-panel) | DeepSeek Harness 的右侧开发者面板：文件、会话历史与 Git 版本控制 | [🔗](https://cordis.run/plugins/dsh-side-panel) |
 | [@a179-sanae/dsh-code-check](https://github.com/a179-sanae/dsh-code-check) | 针对 DeepSeek Harness 的自动类型检查与 lint 诊断：模型编辑代码后，tsc 在后台运行，code_check 工具报告出错的地方 | [🔗](https://cordis.run/plugins/a179-sanae-dsh-code-check) |
@@ -151,12 +151,12 @@
 | [dsh-douyin](https://github.com/AnacondaKC/dsh-douyin) | DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播 | [🔗](https://cordis.run/plugins/dsh-douyin) |
 | [self-control-guard](https://github.com/pandashere/dsh-self-control-guard) | DeepSeek Harness的自控守卫：拦截来自bash的主机终止尝试，训练受控退出/重启工具，执行经令牌确认的优雅退出/重启，并写入重启恢复清单 | [🔗](https://cordis.run/plugins/self-control-guard) |
 | [@dsh-polyglot/bundle](https://github.com/Jesse-njx/dsh-polyglot) | dsh-polyglot —— 面向 DSH 的模型切换器：它提供了一个通用的 OpenAI 兼容 ctx.llm 适配器，内置经过精心挑选的免费/廉价 … | [🔗](https://cordis.run/plugins/dsh-polyglot-bundle) |
+| [@dsh-external/dsh-kb-sieve](https://github.com/omdsh-dev/dsh-kb-sieve) | 知识库筛子：把文档（md/txt/docx/pdf）构建成可审计知识包（references + SQLite FTS5），提供确定性检索（kb_quer… | [🔗](https://cordis.run/plugins/dsh-external-dsh-kb-sieve) |
 | [dsh-revive](https://github.com/omdsh-dev/dsh-revive) | DSH 一键复活：重启后自动向所有被打断的会话发送「继续」指令（/revive 命令 + revive_sessions 工具 + 浏览器一键按钮） | [🔗](https://cordis.run/plugins/dsh-revive) |
 | [dsh-switch](https://github.com/dongsheng123132/dsh-switch) | DeepSeek Harness 的证据优先模型控制平面 | [🔗](https://cordis.run/plugins/dsh-switch) |
 | [dsh-plugin-verified-search](https://github.com/f0909172434/dsh-plugin-verified-search) | DeepSeek Harness 的已验证实时来源搜索工作流 | [🔗](https://cordis.run/plugins/dsh-plugin-verified-search) |
 | [dsh-playwright-cli](https://github.com/mitao-su/dsh-playwright-cli) | DeepSeek Harness 主机插件，封装 Playwright CLI：从智能体循环中安装浏览器、运行测试并打开 HTML 报告 | [🔗](https://cordis.run/plugins/dsh-playwright-cli) |
 | [dsh-daily-progress](https://github.com/omdsh-dev/dsh-daily-progress) | DSH 每日进度成就插件：晚上规划明日计划，今日以待办清单逐项勾选，编辑器停靠栏中的完成率温度计组件 | [🔗](https://cordis.run/plugins/dsh-daily-progress) |
-| [@dsh-external/dsh-kb-sieve](https://github.com/omdsh-dev/dsh-kb-sieve) | 知识库筛子：把文档（md/txt/docx/pdf）构建成可审计知识包（references + SQLite FTS5），提供确定性检索（kb_quer… | [🔗](https://cordis.run/plugins/dsh-external-dsh-kb-sieve) |
 | [@deepseek-ai/dsh-tool-regex](https://github.com/omdsh-dev/dsh-tool-regex) | DSH regex 工具：对文本进行测试/查找/替换，提供静态模式解释，零依赖且带 ReDoS 防护 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-regex) |
 | [@towzai/dsh-memory](https://github.com/Towzai/dsh-memory) | DeepSeek Harness (dsh) 的跨会话记忆插件：基于 YAML 的记住/回忆/忘记/置顶工具、嵌入搜索，以及带 WebUI 上下文注入可见… | [🔗](https://cordis.run/plugins/towzai-dsh-memory) |
 | [dsh-nocturne-memory](https://github.com/RealAlexandreAI/dsh-nocturne-memory) | DeepSeek Harness 插件：Nocturne Memory 客户端 — 自动化长期记忆（启动/读取/搜索/创建/更新），由你自己的 Noctu… | [🔗](https://cordis.run/plugins/dsh-nocturne-memory) |
@@ -316,8 +316,8 @@
 | [dsh-plugin-ramify](https://github.com/yanglongyun/dsh-ramify) | 用于DeepSeek Harness的创意分支画布插件 | [🔗](https://cordis.run/plugins/ramify-dsh-ramify) |
 | [dsh-provider-model-configurator](https://github.com/LiangYin233/dsh-model-config-sync) | DeepSeek Harness 的提供商模型配置器：跨所有已配置的提供商查看、创建、编辑、复制和删除模型条目（上下文窗口、最大输出、模态、推理力度），并… | [🔗](https://cordis.run/plugins/dsh-model-config-sync) |
 | [dsh-balance-meter](https://github.com/Ghost011118/dsh-balance-meter) | dsh 网页界面的 DeepSeek 账户余额与用量读取器：调用官方 Get User Balance 接口，在页面上显示当前剩余余额和消费情况 | [🔗](https://cordis.run/plugins/dsh-balance-meter) |
-| [dsh-openai-codex-auth](https://github.com/yoke233/dsh-openai-codex-auth) | 用于DeepSeek Harness的OpenAI Codex OAuth登录插件 | [🔗](https://cordis.run/plugins/dsh-openai-codex-auth) |
 | [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) | dsh-superpowers：DeepSeek Harness 的 Superpowers（obra/superpowers）插件，包含软件开发方法论技… | [🔗](https://cordis.run/plugins/dsh-superpowers) |
+| [dsh-openai-codex-auth](https://github.com/yoke233/dsh-openai-codex-auth) | 用于DeepSeek Harness的OpenAI Codex OAuth登录插件 | [🔗](https://cordis.run/plugins/dsh-openai-codex-auth) |
 | [deepseek-manners](https://github.com/Moeblack/deepseek-manners) | 在每次发消息之后给可爱的鲸鱼娘说谢谢（默认「谢谢你，鲸鱼大人」），仅当轮生效 | [🔗](https://cordis.run/plugins/deepseek-manners) |
 | [@huanlin/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | 两级 DSH 工作区侧边栏，含全局最近会话与面包屑导航 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar) |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | BitFun 与 DSH ACP 交互对接插件：通过 Agent Client Protocol 将 BitFun agent（https://githu… | [🔗](https://cordis.run/plugins/dsh-acp-for-bitfun) |
