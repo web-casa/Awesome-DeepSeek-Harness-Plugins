@@ -66,13 +66,13 @@
 | [@deepseek-ai/dsh-tool-calculator](https://github.com/omdsh-dev/dsh-tool-calculator) | DSH 计算器工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-calculator) |
 | [@dsh-skillport/bundle](https://github.com/Jesse-njx/dsh-skillport) | dsh-skillport — 你已有的每种技能（Claude Code、Codex、Cursor、Gemini CLI）都能在 DSH 中使用：跨 .c… | [🔗](https://cordis.run/plugins/dsh-skillport-bundle) |
 | [@bill9109/dsh-101](https://github.com/bill9109/dsh-101) | @bill9109/dsh-101 的文档优先阅读器配置包，适用于 DeepSeek Harness：精选、有序、可搜索、可翻译地阅读 DSH 自身文档，… | [🔗](https://cordis.run/plugins/dsh-external-dsh-101) |
+| [@jinhuang712/dsh-survey](https://github.com/jinhuang712/dsh-survey) | 面向DeepSeek Harness的问卷式调查插件：do_a_survey工具可一次提出1-10+个问题（单选/多选/是否/对比/开放类型），支持四种呈… | [🔗](https://cordis.run/plugins/dsh-survey) |
 | [@loserfox/git-identity](https://github.com/LoserFox/dsh-git-identity) | DSH profile bundle：Git 提交固定采用环境自身作者身份（优先 gh CLI 登录账号、GitHub noreply 邮箱），GIT_A… | [🔗](https://cordis.run/plugins/loserfox-git-identity) |
 | [@why913/dshx](https://github.com/why913/dshx) | DeepSeek Harness (dsh) 缺失的伴生 CLI：一条命令管理 MCP 服务器 — add/list/remove/test，支持 dry… | [🔗](https://cordis.run/plugins/why913-dshx) |
 | [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [dsh-tavily-search](https://github.com/zhouzhencheng07/dsh-tavily-search) | 基于 Tavily 的搜索提供商（直接调用 Tavily Search API，不消耗 LLM token），用于 DeepSeek Harness 的 … | [🔗](https://cordis.run/plugins/dsh-tavily-search) |
 | [dsh-tool-describe-image](https://github.com/sala003/dsh-tool-describe-image) | DSH插件：describe_image工具 + 浏览器端粘贴图片转文字组件，通过DashScope qwen-vl将图像理解桥接至纯文本模型 | [🔗](https://cordis.run/plugins/dsh-tool-describe-image) |
 | [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) | 面向 DeepSeek Harness 的结构化、安全 Git 工具族：提供 status/diff/log/branch/stage/commit/st… | [🔗](https://cordis.run/plugins/dsh-tool-git) |
-| [@jinhuang712/dsh-survey](https://github.com/jinhuang712/dsh-survey) | 面向DeepSeek Harness的问卷式调查插件：do_a_survey工具可一次提出1-10+个问题（单选/多选/是否/对比/开放类型），支持四种呈… | [🔗](https://cordis.run/plugins/dsh-survey) |
 | [shopline-ai-toolkit-dsh](https://github.com/lunw/shopline-ai-toolkit-dsh) | SHOPLINE AI Toolkit for DeepSeek Harness (DSH)：连接官方 SHOPLINE Developer MCP 服务… | [🔗](https://cordis.run/plugins/shopline-ai-toolkit-dsh) |
 | [@deepseek-ai/dsh-tool-stat](https://github.com/omdsh-dev/dsh-tool-stat) | DSH 统计工具：对显式有限数值数组执行描述、百分位、频率与相关性分析；零依赖，结果确定且数值稳定（Neumaier求和 + Welford方差 + 线性… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-stat) |
 | [dsh-find-skill](https://github.com/Moximxxx/dsh-find-skill) | 将 vercel-labs/skills 生态接入 dsh：LLM 驱动的技能搜索、安装与生命周期管理，支持临时/项目/全局范围 | [🔗](https://cordis.run/plugins/dsh-find-skill) |
@@ -320,10 +320,10 @@
 | [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) | dsh-superpowers：DeepSeek Harness 的 Superpowers（obra/superpowers）插件，包含软件开发方法论技… | [🔗](https://cordis.run/plugins/dsh-superpowers) |
 | [deepseek-manners](https://github.com/Moeblack/deepseek-manners) | 在每次发消息之后给可爱的鲸鱼娘说谢谢（默认「谢谢你，鲸鱼大人」），仅当轮生效 | [🔗](https://cordis.run/plugins/deepseek-manners) |
 | [@huanlin/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | 两级 DSH 工作区侧边栏，含全局最近会话与面包屑导航 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar) |
+| [@huanlin/dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) | 提供 run_python 和 run_node 工具，支持配置解释器路径；设置卡片（通过 /interpreters/api HTTP 路由）让用户设定… | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-interpreters) |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | BitFun 与 DSH ACP 交互对接插件：通过 Agent Client Protocol 将 BitFun agent（https://githu… | [🔗](https://cordis.run/plugins/dsh-acp-for-bitfun) |
 | [codex-plugin-dsh](https://github.com/wingoo/codex-plugin-dsh) | DeepSeek Harness 的 Codex App Server 模型提供器插件 | [🔗](https://cordis.run/plugins/codex-plugin-dsh) |
 | [@huanlin/dsh-plugin-auto-blame](https://github.com/HuanLinOTO/dsh-plugin-auto-blame) | Auto-blame：当一轮对话结束时，向 LLM 请求三个毒舌的后续提示，并以点击即可发送的气泡形式显示在输入框上方 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-auto-blame) |
-| [@huanlin/dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) | 提供 run_python 和 run_node 工具，支持配置解释器路径；设置卡片（通过 /interpreters/api HTTP 路由）让用户设定… | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-interpreters) |
 | [nowledge-mem-deepseek-harness](https://github.com/nowledge-co/nowledge-mem-deepseek-harness) | 用于 Nowledge Mem 的社区 DeepSeek Harness 捆绑包：Context Bundle、提示时召回、Mem MCP 工具和 DSH… | [🔗](https://cordis.run/plugins/nowledge-mem-deepseek-harness) |
 | [dsh-blue-whale-maid](https://github.com/yuxino/dsh-blue-whale-maid) | 蓝鲸女仆 — 一款适用于 DeepSeek Harness 网页 GUI 的桌面像素宠物（画师：simashui @ codex-pets.net） | [🔗](https://cordis.run/plugins/dsh-blue-whale-maid) |
 | [@zerohackz/dsh-openflowframes](https://github.com/ZeroHackz/OpenFlowFrames) | DeepSeek Harness 插件，将 OpenFlowFrames 视频帧插值（RIFE）封装为智能体工具 | [🔗](https://cordis.run/plugins/zerohackz-dsh-openflowframes) |
