@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-05",
   "total": 349,
-  "generatedAt": "2026-12-04T05:59:44.461Z",
+  "generatedAt": "2026-12-05T05:59:44.125Z",
   "plugins": [
     {
       "slug": "dsh-cc-tui",
@@ -18,7 +18,7 @@
       "license": "MIT",
       "latestVersion": "0.4.2",
       "downloadsCached": 0,
-      "stars": 8651,
+      "stars": 8691,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-cc-tui",
@@ -39,7 +39,7 @@
       "license": "Apache-2.0",
       "latestVersion": "0.90.1",
       "downloadsCached": 0,
-      "stars": 5628,
+      "stars": 5648,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-context",
@@ -60,7 +60,7 @@
       "license": "MIT",
       "latestVersion": "0.33.0",
       "downloadsCached": 0,
-      "stars": 5418,
+      "stars": 5427,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-better-sidebar",
@@ -81,7 +81,7 @@
       "license": "MIT",
       "latestVersion": "3.27.6",
       "downloadsCached": 0,
-      "stars": 5142,
+      "stars": 5147,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @liustack/modlens",
@@ -102,7 +102,7 @@
       "license": "MIT",
       "latestVersion": "5.11.0",
       "downloadsCached": 0,
-      "stars": 3973,
+      "stars": 3985,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @xmanrui/dsh-im",
@@ -123,7 +123,7 @@
       "license": "GPL-2.0",
       "latestVersion": "2.13.2",
       "downloadsCached": 0,
-      "stars": 3242,
+      "stars": 3247,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-pocket",
@@ -144,7 +144,7 @@
       "license": "MIT",
       "latestVersion": "0.1.32",
       "downloadsCached": null,
-      "stars": 3192,
+      "stars": 3207,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/NanmiCoder/dsh-agent-teams",
@@ -163,9 +163,9 @@
       "repoUrl": "https://github.com/shanliuling/dsh-image-gen",
       "author": "shanliuling",
       "license": "Apache-2.0",
-      "latestVersion": "0.12.5",
+      "latestVersion": "0.12.6",
       "downloadsCached": 0,
-      "stars": 1966,
+      "stars": 1996,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-image-gen",
@@ -186,7 +186,7 @@
       "license": "MIT",
       "latestVersion": "3.5.0",
       "downloadsCached": 0,
-      "stars": 1317,
+      "stars": 1316,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-vision-router",
@@ -207,7 +207,7 @@
       "license": "MIT",
       "latestVersion": "0.5.60",
       "downloadsCached": 0,
-      "stars": 1197,
+      "stars": 1200,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-mnemon",
@@ -228,7 +228,7 @@
       "license": "MIT",
       "latestVersion": "0.17.0",
       "downloadsCached": null,
-      "stars": 1103,
+      "stars": 1105,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/omdsh-dev/dsh-genui",
@@ -250,7 +250,7 @@
       "license": "MIT",
       "latestVersion": "0.1.54",
       "downloadsCached": 0,
-      "stars": 962,
+      "stars": 961,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @anionex/dsh-vision-toolkit",
@@ -271,7 +271,7 @@
       "license": "MIT",
       "latestVersion": "0.1.4",
       "downloadsCached": 0,
-      "stars": 962,
+      "stars": 961,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @dsh-external/dsh-vision-toolkit",
@@ -292,7 +292,7 @@
       "license": "BSD-3-Clause",
       "latestVersion": "0.1.6",
       "downloadsCached": null,
-      "stars": 742,
+      "stars": 743,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/Nagi-ovo/dsh-ads",
@@ -313,7 +313,7 @@
       "license": "MIT",
       "latestVersion": "0.6.3",
       "downloadsCached": 0,
-      "stars": 580,
+      "stars": 581,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-at-file",
@@ -355,7 +355,7 @@
       "license": "BSD-3-Clause",
       "latestVersion": "0.1.10",
       "downloadsCached": null,
-      "stars": 355,
+      "stars": 356,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/Nagi-ovo/dsh-visualize",
@@ -376,7 +376,7 @@
       "license": "MIT",
       "latestVersion": "0.26.9",
       "downloadsCached": 0,
-      "stars": 339,
+      "stars": 340,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-chat-import",
@@ -608,7 +608,7 @@
       "license": "MIT",
       "latestVersion": "0.4.0",
       "downloadsCached": null,
-      "stars": 146,
+      "stars": 147,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/THU-MAIC/dsh-openmaic",
@@ -734,7 +734,7 @@
       "license": "Apache-2.0",
       "latestVersion": "0.6.36",
       "downloadsCached": 0,
-      "stars": 101,
+      "stars": 100,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-mcp-panel",
@@ -783,6 +783,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-github"
     },
     {
+      "slug": "multica-ai-dsh-runtime",
+      "name": "@multica-ai/dsh-runtime",
+      "nameZh": "@multica-ai/dsh-runtime",
+      "description": "Private DeepSeek Harness runtime bridge for Multica",
+      "descriptionZh": "为Multica提供的私有DeepSeek Harness运行时桥接",
+      "npmPackage": "https://github.com/forrestchang/dsh-multica-runtime",
+      "categories": [
+        "plugin-productivity"
+      ],
+      "repoUrl": "https://github.com/forrestchang/dsh-multica-runtime",
+      "author": "forrestchang",
+      "license": "UNLICENSED",
+      "latestVersion": "0.2.0-private.1",
+      "downloadsCached": null,
+      "stars": 93,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/forrestchang/dsh-multica-runtime",
+      "cordisUrl": "https://cordis.run/plugins/multica-ai-dsh-runtime"
+    },
+    {
       "slug": "dsh-web-search-pro",
       "name": "dsh-web-search-pro",
       "nameZh": "dsh-web-search-pro",
@@ -802,27 +823,6 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-web-search-pro",
       "cordisUrl": "https://cordis.run/plugins/dsh-web-search-pro"
-    },
-    {
-      "slug": "multica-ai-dsh-runtime",
-      "name": "@multica-ai/dsh-runtime",
-      "nameZh": "@multica-ai/dsh-runtime",
-      "description": "Private DeepSeek Harness runtime bridge for Multica",
-      "descriptionZh": "为Multica提供的私有DeepSeek Harness运行时桥接",
-      "npmPackage": "https://github.com/forrestchang/dsh-multica-runtime",
-      "categories": [
-        "plugin-productivity"
-      ],
-      "repoUrl": "https://github.com/forrestchang/dsh-multica-runtime",
-      "author": "forrestchang",
-      "license": "UNLICENSED",
-      "latestVersion": "0.2.0-private.1",
-      "downloadsCached": null,
-      "stars": 92,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/forrestchang/dsh-multica-runtime",
-      "cordisUrl": "https://cordis.run/plugins/multica-ai-dsh-runtime"
     },
     {
       "slug": "dsh-context-doctor",
@@ -1245,6 +1245,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-minigames"
     },
     {
+      "slug": "anweat-dsh-browser",
+      "name": "@anweat/dsh-browser",
+      "nameZh": "@anweat/dsh-browser",
+      "description": "Browser runtime plugin for DeepSeek Harness (scoped @anweat) — ships Playwright and Patchright, uses your system Chrome / Edge (or a Playwright Chromium you install), optionally drives OpenCLI site adapters, exposes a `browser` service and interactive bro",
+      "descriptionZh": "Self-contained browser runtime plugin for DeepSeek Harness (scoped @anweat) — bundles Playwright (chromium) and OpenCLI as plugin-local dependencies (with global-reuse fallback), exposes a `browser` service and interactive browser tools.",
+      "npmPackage": "@anweat/dsh-browser",
+      "categories": [
+        "data-integration"
+      ],
+      "repoUrl": "https://github.com/anweat/dsh-browser",
+      "author": null,
+      "license": "MIT",
+      "latestVersion": "0.2.3",
+      "downloadsCached": 0,
+      "stars": 34,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add @anweat/dsh-browser",
+      "cordisUrl": "https://cordis.run/plugins/anweat-dsh-browser"
+    },
+    {
       "slug": "dsh-external-dsh-deep-research",
       "name": "@dsh-external/dsh-deep-research",
       "nameZh": "@dsh-external/dsh-deep-research",
@@ -1264,27 +1285,6 @@
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/omdsh-dev/dsh-deep-research",
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-deep-research"
-    },
-    {
-      "slug": "anweat-dsh-browser",
-      "name": "@anweat/dsh-browser",
-      "nameZh": "@anweat/dsh-browser",
-      "description": "Browser runtime plugin for DeepSeek Harness (scoped @anweat) — ships Playwright and Patchright, uses your system Chrome / Edge (or a Playwright Chromium you install), optionally drives OpenCLI site adapters, exposes a `browser` service and interactive bro",
-      "descriptionZh": "Self-contained browser runtime plugin for DeepSeek Harness (scoped @anweat) — bundles Playwright (chromium) and OpenCLI as plugin-local dependencies (with global-reuse fallback), exposes a `browser` service and interactive browser tools.",
-      "npmPackage": "@anweat/dsh-browser",
-      "categories": [
-        "data-integration"
-      ],
-      "repoUrl": "https://github.com/anweat/dsh-browser",
-      "author": null,
-      "license": "MIT",
-      "latestVersion": "0.2.3",
-      "downloadsCached": 0,
-      "stars": 33,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add @anweat/dsh-browser",
-      "cordisUrl": "https://cordis.run/plugins/anweat-dsh-browser"
     },
     {
       "slug": "bill9109-dsh-web-ui-notify",
@@ -1602,27 +1602,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-stock-market"
     },
     {
-      "slug": "bill9109-dsh-drag-and-drop",
-      "name": "dsh-drag-and-drop",
-      "nameZh": "dsh-drag-and-drop",
-      "description": "Drag local files into the DSH Web UI and insert their original filesystem paths without uploading or copying them",
-      "descriptionZh": "将本地文件拖入 DSH Web UI，即可插入其原始文件系统路径，无需上传或复制",
-      "npmPackage": "https://github.com/bill9109/dsh-drag-and-drop",
-      "categories": [
-        "themes-ui"
-      ],
-      "repoUrl": "https://github.com/bill9109/dsh-drag-and-drop",
-      "author": "bill9109",
-      "license": "BSD-3-Clause",
-      "latestVersion": "0.1.7",
-      "downloadsCached": null,
-      "stars": 21,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/bill9109/dsh-drag-and-drop",
-      "cordisUrl": "https://cordis.run/plugins/bill9109-dsh-drag-and-drop"
-    },
-    {
       "slug": "ramify-dsh-ramify",
       "name": "dsh-plugin-ramify",
       "nameZh": "dsh-plugin-ramify",
@@ -1665,6 +1644,27 @@
       "cordisUrl": "https://cordis.run/plugins/dingyi222666-dsh-focus-chat"
     },
     {
+      "slug": "bill9109-dsh-drag-and-drop",
+      "name": "dsh-drag-and-drop",
+      "nameZh": "dsh-drag-and-drop",
+      "description": "Drag local files into the DSH Web UI and insert their original filesystem paths without uploading or copying them",
+      "descriptionZh": "将本地文件拖入 DSH Web UI，即可插入其原始文件系统路径，无需上传或复制",
+      "npmPackage": "https://github.com/bill9109/dsh-drag-and-drop",
+      "categories": [
+        "themes-ui"
+      ],
+      "repoUrl": "https://github.com/bill9109/dsh-drag-and-drop",
+      "author": "bill9109",
+      "license": "BSD-3-Clause",
+      "latestVersion": "0.1.7",
+      "downloadsCached": null,
+      "stars": 20,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/bill9109/dsh-drag-and-drop",
+      "cordisUrl": "https://cordis.run/plugins/bill9109-dsh-drag-and-drop"
+    },
+    {
       "slug": "dsh-background-agents",
       "name": "dsh-background-agents",
       "nameZh": "dsh-background-agents",
@@ -1679,7 +1679,7 @@
       "license": "Apache-2.0",
       "latestVersion": "0.10.3",
       "downloadsCached": 0,
-      "stars": 20,
+      "stars": 19,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-background-agents",
@@ -1917,6 +1917,27 @@
       "cordisUrl": "https://cordis.run/plugins/deepseek-ai-dsh-deepresearch"
     },
     {
+      "slug": "dsh-openai-codex-auth",
+      "name": "dsh-openai-codex-auth",
+      "nameZh": "dsh-openai-codex-auth",
+      "description": "Unofficial OpenAI Codex provider for DeepSeek Harness with ChatGPT subscription sign-in.",
+      "descriptionZh": "用于DeepSeek Harness的OpenAI Codex OAuth登录插件",
+      "npmPackage": "dsh-openai-codex-auth",
+      "categories": [
+        "plugin-productivity"
+      ],
+      "repoUrl": "https://github.com/yoke233/dsh-openai-codex-auth",
+      "author": "yoke233",
+      "license": "MIT",
+      "latestVersion": "0.7.0",
+      "downloadsCached": 0,
+      "stars": 15,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add dsh-openai-codex-auth",
+      "cordisUrl": "https://cordis.run/plugins/dsh-openai-codex-auth"
+    },
+    {
       "slug": "dsh-external-dsh-plannotator",
       "name": "@dsh-external/dsh-plannotator",
       "nameZh": "@dsh-external/dsh-plannotator",
@@ -1957,27 +1978,6 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-deeptutor",
       "cordisUrl": "https://cordis.run/plugins/dsh-deeptutor"
-    },
-    {
-      "slug": "dsh-openai-codex-auth",
-      "name": "dsh-openai-codex-auth",
-      "nameZh": "dsh-openai-codex-auth",
-      "description": "Unofficial OpenAI Codex provider for DeepSeek Harness with ChatGPT subscription sign-in.",
-      "descriptionZh": "用于DeepSeek Harness的OpenAI Codex OAuth登录插件",
-      "npmPackage": "dsh-openai-codex-auth",
-      "categories": [
-        "plugin-productivity"
-      ],
-      "repoUrl": "https://github.com/yoke233/dsh-openai-codex-auth",
-      "author": "yoke233",
-      "license": "MIT",
-      "latestVersion": "0.7.0",
-      "downloadsCached": 0,
-      "stars": 14,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add dsh-openai-codex-auth",
-      "cordisUrl": "https://cordis.run/plugins/dsh-openai-codex-auth"
     },
     {
       "slug": "dsh-superpowers",
@@ -2211,6 +2211,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-better-browser"
     },
     {
+      "slug": "deepseek-ai-dsh-tui",
+      "name": "@deepseek-ai/dsh-tui",
+      "nameZh": "@deepseek-ai/dsh-tui",
+      "description": "Interactive pi-tui terminal front door for DeepSeek Harness agents",
+      "descriptionZh": "DeepSeek Harness代理的交互式pi-tui终端入口",
+      "npmPackage": "https://github.com/turtle1999/turtle-ui",
+      "categories": [
+        "themes-ui"
+      ],
+      "repoUrl": "https://github.com/turtle1999/turtle-ui",
+      "author": "turtle1999",
+      "license": "BSD-3-Clause",
+      "latestVersion": "0.0.1",
+      "downloadsCached": null,
+      "stars": 11,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/turtle1999/turtle-ui",
+      "cordisUrl": "https://cordis.run/plugins/deepseek-ai-dsh-tui"
+    },
+    {
       "slug": "huanlin-dsh-plugin-interpreters",
       "name": "@huanlin/dsh-plugin-interpreters",
       "nameZh": "@huanlin/dsh-plugin-interpreters",
@@ -2274,27 +2295,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-search-mcp"
     },
     {
-      "slug": "deepseek-ai-dsh-tui",
-      "name": "@deepseek-ai/dsh-tui",
-      "nameZh": "@deepseek-ai/dsh-tui",
-      "description": "Interactive pi-tui terminal front door for DeepSeek Harness agents",
-      "descriptionZh": "DeepSeek Harness代理的交互式pi-tui终端入口",
-      "npmPackage": "https://github.com/turtle1999/turtle-ui",
-      "categories": [
-        "themes-ui"
-      ],
-      "repoUrl": "https://github.com/turtle1999/turtle-ui",
-      "author": "turtle1999",
-      "license": "BSD-3-Clause",
-      "latestVersion": "0.0.1",
-      "downloadsCached": null,
-      "stars": 10,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/turtle1999/turtle-ui",
-      "cordisUrl": "https://cordis.run/plugins/deepseek-ai-dsh-tui"
-    },
-    {
       "slug": "codex-plugin-dsh",
       "name": "codex-plugin-dsh",
       "nameZh": "codex-plugin-dsh",
@@ -2314,6 +2314,27 @@
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/wingoo/codex-plugin-dsh",
       "cordisUrl": "https://cordis.run/plugins/codex-plugin-dsh"
+    },
+    {
+      "slug": "zerohackz-dsh-openflowframes",
+      "name": "@zerohackz/dsh-openflowframes",
+      "nameZh": "@zerohackz/dsh-openflowframes",
+      "description": "DeepSeek Harness plugin exposing OpenFlowFrames video frame interpolation (RIFE) as agent tools",
+      "descriptionZh": "DeepSeek Harness 插件，将 OpenFlowFrames 视频帧插值（RIFE）封装为智能体工具。",
+      "npmPackage": "https://github.com/ZeroHackz/OpenFlowFrames",
+      "categories": [
+        "plugin-productivity"
+      ],
+      "repoUrl": "https://github.com/ZeroHackz/OpenFlowFrames",
+      "author": "ZeroHackz",
+      "license": "MIT",
+      "latestVersion": "0.1.0",
+      "downloadsCached": null,
+      "stars": 10,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/ZeroHackz/OpenFlowFrames",
+      "cordisUrl": "https://cordis.run/plugins/zerohackz-dsh-openflowframes"
     },
     {
       "slug": "huanlin-dsh-plugin-anti-ads",
@@ -2433,7 +2454,7 @@
       "repoUrl": "https://github.com/wbin0001/dsh-comfyui-canvas",
       "author": null,
       "license": "MIT",
-      "latestVersion": "0.1.13",
+      "latestVersion": "0.1.14",
       "downloadsCached": 0,
       "stars": 9,
       "securityStatus": "clean",
@@ -2589,27 +2610,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-chrome-devtools"
     },
     {
-      "slug": "zerohackz-dsh-openflowframes",
-      "name": "@zerohackz/dsh-openflowframes",
-      "nameZh": "@zerohackz/dsh-openflowframes",
-      "description": "DeepSeek Harness plugin exposing OpenFlowFrames video frame interpolation (RIFE) as agent tools",
-      "descriptionZh": "DeepSeek Harness 插件，将 OpenFlowFrames 视频帧插值（RIFE）封装为智能体工具。",
-      "npmPackage": "https://github.com/ZeroHackz/OpenFlowFrames",
-      "categories": [
-        "plugin-productivity"
-      ],
-      "repoUrl": "https://github.com/ZeroHackz/OpenFlowFrames",
-      "author": "ZeroHackz",
-      "license": "MIT",
-      "latestVersion": "0.1.0",
-      "downloadsCached": null,
-      "stars": 9,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/ZeroHackz/OpenFlowFrames",
-      "cordisUrl": "https://cordis.run/plugins/zerohackz-dsh-openflowframes"
-    },
-    {
       "slug": "huanlin-dsh-plugin-d399",
       "name": "@huanlin/dsh-plugin-d399",
       "nameZh": "@huanlin/dsh-plugin-d399",
@@ -2671,6 +2671,27 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-agent-message",
       "cordisUrl": "https://cordis.run/plugins/dsh-agent-message"
+    },
+    {
+      "slug": "dsh-meta-orchestrator",
+      "name": "dsh-meta-orchestrator",
+      "nameZh": "dsh-meta-orchestrator",
+      "description": "A model-native meta-agent plugin for DeepSeek Harness: the model synthesizes task-specific workflows at runtime from five agentic workflow patterns (prompt chaining, parallel workers, router, supervisor, evaluation loop) and coordinates tools and subagent",
+      "descriptionZh": "DeepSeek Harness 的模型原生元代理插件：模型在运行时从五种代理工作流模式（提示链、并行工作器、路由器、监督者、评估循环）中综合生成任务特定工作流，并协调工具和子代理。",
+      "npmPackage": "dsh-meta-orchestrator",
+      "categories": [
+        "workflow"
+      ],
+      "repoUrl": "https://github.com/jiruidai/dsh-meta-orchestrator",
+      "author": "jiruidai",
+      "license": "MIT",
+      "latestVersion": "0.2.0",
+      "downloadsCached": 0,
+      "stars": 8,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add dsh-meta-orchestrator",
+      "cordisUrl": "https://cordis.run/plugins/dsh-meta-orchestrator"
     },
     {
       "slug": "dsh-plugin-claude-bridge",
@@ -2904,27 +2925,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-diff-stat"
     },
     {
-      "slug": "dsh-meta-orchestrator",
-      "name": "dsh-meta-orchestrator",
-      "nameZh": "dsh-meta-orchestrator",
-      "description": "A model-native meta-agent plugin for DeepSeek Harness: the model synthesizes task-specific workflows at runtime from five agentic workflow patterns (prompt chaining, parallel workers, router, supervisor, evaluation loop) and coordinates tools and subagent",
-      "descriptionZh": "DeepSeek Harness 的模型原生元代理插件：模型在运行时从五种代理工作流模式（提示链、并行工作器、路由器、监督者、评估循环）中综合生成任务特定工作流，并协调工具和子代理。",
-      "npmPackage": "dsh-meta-orchestrator",
-      "categories": [
-        "workflow"
-      ],
-      "repoUrl": "https://github.com/jiruidai/dsh-meta-orchestrator",
-      "author": "jiruidai",
-      "license": "MIT",
-      "latestVersion": "0.2.0",
-      "downloadsCached": 0,
-      "stars": 7,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add dsh-meta-orchestrator",
-      "cordisUrl": "https://cordis.run/plugins/dsh-meta-orchestrator"
-    },
-    {
       "slug": "dsh-session-hub",
       "name": "dsh-session-hub",
       "nameZh": "dsh-session-hub",
@@ -3112,6 +3112,27 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-plugin-acp",
       "cordisUrl": "https://cordis.run/plugins/dsh-plugin-acp"
+    },
+    {
+      "slug": "dsh-douyin",
+      "name": "dsh-douyin",
+      "nameZh": "dsh-douyin",
+      "description": "DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播",
+      "descriptionZh": "DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播",
+      "npmPackage": "https://github.com/AnacondaKC/dsh-douyin",
+      "categories": [
+        "workflow"
+      ],
+      "repoUrl": "https://github.com/AnacondaKC/dsh-douyin",
+      "author": "AnacondaKC",
+      "license": "BSD-3-Clause",
+      "latestVersion": "0.2.0",
+      "downloadsCached": null,
+      "stars": 6,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/AnacondaKC/dsh-douyin",
+      "cordisUrl": "https://cordis.run/plugins/dsh-douyin"
     },
     {
       "slug": "dsh-external-dsh-101",
@@ -3364,27 +3385,6 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-tool-git",
       "cordisUrl": "https://cordis.run/plugins/dsh-tool-git"
-    },
-    {
-      "slug": "dsh-douyin",
-      "name": "dsh-douyin",
-      "nameZh": "dsh-douyin",
-      "description": "DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播",
-      "descriptionZh": "DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播",
-      "npmPackage": "https://github.com/AnacondaKC/dsh-douyin",
-      "categories": [
-        "workflow"
-      ],
-      "repoUrl": "https://github.com/AnacondaKC/dsh-douyin",
-      "author": "AnacondaKC",
-      "license": "BSD-3-Clause",
-      "latestVersion": "0.2.0",
-      "downloadsCached": null,
-      "stars": 5,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/AnacondaKC/dsh-douyin",
-      "cordisUrl": "https://cordis.run/plugins/dsh-douyin"
     },
     {
       "slug": "dsh-telegram-relay",
@@ -5508,6 +5508,27 @@
       "cordisUrl": "https://cordis.run/plugins/towzai-dsh-memory"
     },
     {
+      "slug": "dsh-capability-inspector",
+      "name": "dsh-capability-inspector",
+      "nameZh": "dsh-capability-inspector",
+      "description": "DeepSeek Harness Doctor: read-only DSH runtime capability diagnostics for tools, models, skills, workspaces, sessions, plugins, and MCP troubleshooting",
+      "descriptionZh": "DeepSeek Harness Doctor：只读式 DSH 运行时能力诊断，支持工具、模型、技能、工作区、会话、插件及 MCP 故障排查",
+      "npmPackage": "https://github.com/tree201/dsh-capability-inspector",
+      "categories": [
+        "plugin-productivity"
+      ],
+      "repoUrl": "https://github.com/tree201/dsh-capability-inspector",
+      "author": "tree201",
+      "license": "MIT",
+      "latestVersion": "0.1.0",
+      "downloadsCached": null,
+      "stars": 2,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/tree201/dsh-capability-inspector",
+      "cordisUrl": "https://cordis.run/plugins/dsh-capability-inspector"
+    },
+    {
       "slug": "dshplug",
       "name": "dshplug",
       "nameZh": "dshplug",
@@ -6325,27 +6346,6 @@
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/skitse/dsh-dev-actions",
       "cordisUrl": "https://cordis.run/plugins/dsh-dev-actions"
-    },
-    {
-      "slug": "dsh-capability-inspector",
-      "name": "dsh-capability-inspector",
-      "nameZh": "dsh-capability-inspector",
-      "description": "DeepSeek Harness Doctor: read-only DSH runtime capability diagnostics for tools, models, skills, workspaces, sessions, plugins, and MCP troubleshooting",
-      "descriptionZh": "DeepSeek Harness Doctor：只读式 DSH 运行时能力诊断，支持工具、模型、技能、工作区、会话、插件及 MCP 故障排查",
-      "npmPackage": "https://github.com/tree201/dsh-capability-inspector",
-      "categories": [
-        "plugin-productivity"
-      ],
-      "repoUrl": "https://github.com/tree201/dsh-capability-inspector",
-      "author": "tree201",
-      "license": "MIT",
-      "latestVersion": "0.1.0",
-      "downloadsCached": null,
-      "stars": 1,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/tree201/dsh-capability-inspector",
-      "cordisUrl": "https://cordis.run/plugins/dsh-capability-inspector"
     },
     {
       "slug": "deepseek-ai-dsh-agent-budget",
