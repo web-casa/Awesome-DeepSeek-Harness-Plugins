@@ -149,9 +149,9 @@
 | [dsh-plugin-acp](https://github.com/agentic-control-plane/dsh-acp-plugin) | DeepSeek Harness 的智能体控制平面 —— 每次工具调用运行前都会对照你的策略检查，并持久记录允许了什么及原因 | [🔗](https://cordis.run/plugins/dsh-plugin-acp) |
 | [dsh-douyin](https://github.com/AnacondaKC/dsh-douyin) | DSH WebUI 侧栏短视频插件：原生播放器、21 个系列选择、直链解析、滚轮历史回放与自动连播 | [🔗](https://cordis.run/plugins/dsh-douyin) |
 | [dsh-monitor](https://github.com/abnerai/dsh-monitor) | Persistent watchers that wake the DeepSeek Harness agent when new messages ar… | [🔗](https://cordis.run/plugins/dsh-monitor) |
+| [@dsh-external/dsh-kb-sieve](https://github.com/omdsh-dev/dsh-kb-sieve) | 知识库筛子：把文档（md/txt/docx/pdf）构建成可审计知识包（references + SQLite FTS5），提供确定性检索（kb_quer… | [🔗](https://cordis.run/plugins/dsh-external-dsh-kb-sieve) |
 | [self-control-guard](https://github.com/pandashere/dsh-self-control-guard) | DeepSeek Harness的自控守卫：拦截来自bash的主机终止尝试，训练受控退出/重启工具，执行经令牌确认的优雅退出/重启，并写入重启恢复清单 | [🔗](https://cordis.run/plugins/self-control-guard) |
 | [@dsh-polyglot/bundle](https://github.com/Jesse-njx/dsh-polyglot) | dsh-polyglot —— 面向 DSH 的模型切换器：它提供了一个通用的 OpenAI 兼容 ctx.llm 适配器，内置经过精心挑选的免费/廉价 … | [🔗](https://cordis.run/plugins/dsh-polyglot-bundle) |
-| [@dsh-external/dsh-kb-sieve](https://github.com/omdsh-dev/dsh-kb-sieve) | 知识库筛子：把文档（md/txt/docx/pdf）构建成可审计知识包（references + SQLite FTS5），提供确定性检索（kb_quer… | [🔗](https://cordis.run/plugins/dsh-external-dsh-kb-sieve) |
 | [dsh-revive](https://github.com/omdsh-dev/dsh-revive) | DSH 一键复活：重启后自动向所有被打断的会话发送「继续」指令（/revive 命令 + revive_sessions 工具 + 浏览器一键按钮） | [🔗](https://cordis.run/plugins/dsh-revive) |
 | [dsh-switch](https://github.com/dongsheng123132/dsh-switch) | DeepSeek Harness 的证据优先模型控制平面 | [🔗](https://cordis.run/plugins/dsh-switch) |
 | [dsh-plugin-verified-search](https://github.com/f0909172434/dsh-plugin-verified-search) | DeepSeek Harness 的已验证实时来源搜索工作流 | [🔗](https://cordis.run/plugins/dsh-plugin-verified-search) |
