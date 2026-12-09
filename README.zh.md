@@ -79,10 +79,10 @@
 | [dsh-tool-chaos](https://github.com/cyanseek/dsh-tool-chaos) | 为 DeepSeek Harness 工具流水线提供确定性故障注入、自主韧性实验和机器可读证据 | [🔗](https://cordis.run/plugins/dsh-tool-chaos) |
 | [@detpecca/dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) | DeepSeek Harness 插件 — 由智能体管理 LLM-Wiki 知识库：wiki_search / wiki_read / wiki_stat… | [🔗](https://cordis.run/plugins/detpecca-dsh-llm-wiki) |
 | [@jiesou/dsh-stream-rules](https://github.com/jiesou/dsh-stream-rules) | 按需注入规则，不浪费上下文 | [🔗](https://cordis.run/plugins/dsh-stream-rules) |
+| [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) | DSH book-to-skill 插件：一个 5 阶段长任务（获取 → 解析 → 理解 → 生成 → 安装），含 3 个人工审核关卡，为代理提供宿主工具… | [🔗](https://cordis.run/plugins/dsh-book2skill) |
 | [@deepseek-ai/dsh-qwen-mm](https://github.com/omdsh-dev/Qwen-MM-Plugins) | Qwen-MM 能力以运行时获取的 Agent 技能和严格的 MCP 工具服务器形式提供 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-qwen-mm) |
 | [dsh-webbridge](https://github.com/bill9109/dsh-webbridge) | @bill9109/dsh-webbridge 是 DeepSeek Harness 的 Kimi WebBridge 宿主插件：通过本地 kimi-we… | [🔗](https://cordis.run/plugins/bill9109-dsh-webbridge) |
 | [@dsh-voice/bundle](https://github.com/Jesse-njx/dsh-voice) | dsh-voice —— 语音输入，语音输出：口述音频转为用户消息（转写），让智能体朗读回复（播报），并在长时间无头运行时留下离场旁白 | [🔗](https://cordis.run/plugins/dsh-voice-bundle) |
-| [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) | DSH book-to-skill 插件：一个 5 阶段长任务（获取 → 解析 → 理解 → 生成 → 安装），含 3 个人工审核关卡，为代理提供宿主工具… | [🔗](https://cordis.run/plugins/dsh-book2skill) |
 | [@deepseek-ai/dsh-tool-csv](https://github.com/omdsh-dev/dsh-tool-csv) | DSH CSV 数据工具：对 RFC 4180 CSV 文本进行解析、查询与统计，零依赖的状态机解析器 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-csv) |
 | [@deepseek-ai/dsh-tool-encoding](https://github.com/omdsh-dev/dsh-tool-encoding) | DSH 编码工具插件 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-encoding) |
 | [@deepseek-ai/dsh-tool-markdown](https://github.com/omdsh-dev/dsh-tool-markdown) | DSH Markdown 工具：HTML 转 Markdown、白名单 Markdown 转 HTML、GFM 表格规范化、TOC 生成 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-markdown) |
