@@ -79,10 +79,10 @@
 | [dsh-tool-chaos](https://github.com/cyanseek/dsh-tool-chaos) | 为 DeepSeek Harness 工具流水线提供确定性故障注入、自主韧性实验和机器可读证据 | [🔗](https://cordis.run/plugins/dsh-tool-chaos) |
 | [@detpecca/dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) | DeepSeek Harness 插件 — 由智能体管理 LLM-Wiki 知识库：wiki_search / wiki_read / wiki_stat… | [🔗](https://cordis.run/plugins/detpecca-dsh-llm-wiki) |
 | [@jiesou/dsh-stream-rules](https://github.com/jiesou/dsh-stream-rules) | 按需注入规则，不浪费上下文 | [🔗](https://cordis.run/plugins/dsh-stream-rules) |
-| [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) | DSH book-to-skill 插件：一个 5 阶段长任务（获取 → 解析 → 理解 → 生成 → 安装），含 3 个人工审核关卡，为代理提供宿主工具… | [🔗](https://cordis.run/plugins/dsh-book2skill) |
 | [@deepseek-ai/dsh-qwen-mm](https://github.com/omdsh-dev/Qwen-MM-Plugins) | Qwen-MM 能力以运行时获取的 Agent 技能和严格的 MCP 工具服务器形式提供 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-qwen-mm) |
 | [dsh-webbridge](https://github.com/bill9109/dsh-webbridge) | @bill9109/dsh-webbridge 是 DeepSeek Harness 的 Kimi WebBridge 宿主插件：通过本地 kimi-we… | [🔗](https://cordis.run/plugins/bill9109-dsh-webbridge) |
 | [@dsh-voice/bundle](https://github.com/Jesse-njx/dsh-voice) | dsh-voice —— 语音输入，语音输出：口述音频转为用户消息（转写），让智能体朗读回复（播报），并在长时间无头运行时留下离场旁白 | [🔗](https://cordis.run/plugins/dsh-voice-bundle) |
+| [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) | DSH book-to-skill 插件：一个 5 阶段长任务（获取 → 解析 → 理解 → 生成 → 安装），含 3 个人工审核关卡，为代理提供宿主工具… | [🔗](https://cordis.run/plugins/dsh-book2skill) |
 | [@deepseek-ai/dsh-tool-csv](https://github.com/omdsh-dev/dsh-tool-csv) | DSH CSV 数据工具：对 RFC 4180 CSV 文本进行解析、查询与统计，零依赖的状态机解析器 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-csv) |
 | [@deepseek-ai/dsh-tool-encoding](https://github.com/omdsh-dev/dsh-tool-encoding) | DSH 编码工具插件 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-encoding) |
 | [@deepseek-ai/dsh-tool-markdown](https://github.com/omdsh-dev/dsh-tool-markdown) | DSH Markdown 工具：HTML 转 Markdown、白名单 Markdown 转 HTML、GFM 表格规范化、TOC 生成 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-markdown) |
@@ -202,9 +202,9 @@
 | [@dingyi222666/dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) | 面向 dsh Web GUI 的 Claude Code 风格聚焦视图：对话的浓缩阅读界面——工具调用折叠为可展开的指标摘要、聊天 1:1 行级界面，以及… | [🔗](https://cordis.run/plugins/dingyi222666-dsh-focus-chat) |
 | [dsh-drag-and-drop](https://github.com/bill9109/dsh-drag-and-drop) | 将本地文件拖入 DSH Web UI，即可插入其原始文件系统路径，无需上传或复制 | [🔗](https://cordis.run/plugins/bill9109-dsh-drag-and-drop) |
 | [@huanlin/dsh-plugin-yet-another-subagent](https://github.com/HuanLinOTO/dsh-plugin-yet-another-subagent) | 可配置的子代理预设，支持 Web UI 设置、实时工具调用/令牌显示与点击跳转子会话 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-yet-another-subagent) |
-| [@xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) | DSH 插件：在设置页可视化编辑系统提示词（deployment persona），支持实时预览与保存 | [🔗](https://cordis.run/plugins/xilin3-dsh-prompt-persona) |
 | [@dsh-external/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) | 适用于 DSH Web 的 Git 审查、终端和文件工作区面板 | [🔗](https://cordis.run/plugins/dsh-external-dsh-side-panel) |
 | [@deepseek-ai/dsh-deepresearch](https://github.com/havingautism/dsh-deepresearch) | 独立、证据优先的研究工作流，具备持久状态和自带网页视图 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-deepresearch) |
+| [@xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) | DSH 插件：在设置页可视化编辑系统提示词（deployment persona），支持实时预览与保存 | [🔗](https://cordis.run/plugins/xilin3-dsh-prompt-persona) |
 | [@dsh-external/dsh-plannotator](https://github.com/titanwings/dsh-plannotator) | DeepSeek Harness 的非官方 Plannotator 集成：可内联注释计划，并向等待中的编码代理返回结构化反馈 | [🔗](https://cordis.run/plugins/dsh-external-dsh-plannotator) |
 | [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [dsh-explain](https://github.com/yuezengwu/dsh-explain) | DSH学习模式插件，具备全局本地优先学习线程 | [🔗](https://cordis.run/plugins/dsh-explain) |
