@@ -42,8 +42,8 @@ and `dsh.bundle` declaration, listed on [cordis.run](https://cordis.run).
 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | Composable, view-based context for DeepSeek Harness | [🔗](https://cordis.run/plugins/dsh-mnemon) |
 | [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) | Codex-style @path references for the DeepSeek Harness web GUI: search workspace paths without injecting file content | [🔗](https://cordis.run/plugins/dsh-at-file) |
 | [dsh-auto-review](https://github.com/perrylink/dsh-auto-review) | Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent or the local non-ge… | [🔗](https://cordis.run/plugins/dsh-auto-review) |
-| [dsh-memento](https://github.com/PerryLink/dsh-memento) | Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory… | [🔗](https://cordis.run/plugins/dsh-memento) |
 | [dsh-permission-rules](https://github.com/perrylink/dsh-permission-rules) | Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: … | [🔗](https://cordis.run/plugins/dsh-permission-rules) |
+| [dsh-memento](https://github.com/PerryLink/dsh-memento) | Bounded, layered, approval-gated, auditable cross-session memory for DeepSeek Harness — a capability seam (ctx.memory… | [🔗](https://cordis.run/plugins/dsh-memento) |
 | [dsh-notification](https://github.com/omdsh-dev/dsh-notification) | Desktop + webhook notifications when your DeepSeek Harness agent finishes a turn, hits an error, or needs approval. | [🔗](https://cordis.run/plugins/dsh-notification) |
 | [@vlln/dsh-navbar](https://github.com/vlln/dsh-navbar) | 对话节点导航条——user 消息快速跳转（自渲染 DOM，官方 client 通道） | [🔗](https://cordis.run/plugins/dsh-external-dsh-navbar) |
 | [dsh-lsp-actions](https://github.com/perrylink/dsh-lsp-actions) | LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, … | [🔗](https://cordis.run/plugins/dsh-lsp-actions) |
@@ -174,7 +174,7 @@ and `dsh.bundle` declaration, listed on [cordis.run](https://cordis.run).
 
 | DeepSeek Harness Plugin | Description | On cordis.run |
 |---|---|---|
-| [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | Better Sidebar for DSH — file tree, editor, changes, tasks and side chat in one column, separate for every conversation | [🔗](https://cordis.run/plugins/dsh-better-sidebar) |
+| [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | A genuinely better sidebar & bottom workbench for DeepSeek Harness — an out-of-the-box dev workbench, deeply customiz… | [🔗](https://cordis.run/plugins/dsh-better-sidebar) |
 | [@changfenhuang/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the ```dsh-ui fence — … | [🔗](https://cordis.run/plugins/omdsh-dev-dsh-genui) |
 | [@anionex/dsh-vision-toolkit](https://github.com/anionex/dsh-vision-toolkit) | DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, OCR, grounding, UI restoration, pixel diff, … | [🔗](https://cordis.run/plugins/dsh-external-dsh-vision-toolkit) |
 | [@dsh-external/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, OCR, grounding, UI restoration, pixel diff, … | [🔗](https://cordis.run/plugins/dsh-external-dsh-vision-toolkit-plugin) |
@@ -206,9 +206,9 @@ and `dsh.bundle` declaration, listed on [cordis.run](https://cordis.run).
 | [@dsh-external/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) | Git review, terminal, and file workspace panel for DSH Web | [🔗](https://cordis.run/plugins/dsh-external-dsh-side-panel) |
 | [@deepseek-ai/dsh-deepresearch](https://github.com/havingautism/dsh-deepresearch) | Evidence-first research workflow with durable state and a Web workspace | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-deepresearch) |
 | [@xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) | DSH 插件：在设置页可视化编辑系统提示词（deployment:persona-prefix），支持实时预览与保存。已适配 DSH 0.2.0-rc.2（兼容 0.1.7-rc.2 起的契约）。 | [🔗](https://cordis.run/plugins/xilin3-dsh-prompt-persona) |
+| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH side-conversation plugin: /side and /btw start isolated forked child sessions (Codex /side & /btw semantics). | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [@dsh-external/dsh-plannotator](https://github.com/titanwings/dsh-plannotator) | Unofficial Plannotator integration for DeepSeek Harness: annotate plans inline and return structured feedback to the … | [🔗](https://cordis.run/plugins/dsh-external-dsh-plannotator) |
 | [dsh-explain](https://github.com/yuezengwu/dsh-explain) | DSH learning-mode plugin with a global local-first learning thread. | [🔗](https://cordis.run/plugins/dsh-explain) |
-| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH side-conversation plugin: /side and /btw start isolated forked child sessions (Codex /side & /btw semantics). | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [deepseek-harness-tui](https://github.com/gxinxing/deepseek-harness-tui) | Interactive terminal UI for deepseek-harness, installed as a dsh profile bundle | [🔗](https://cordis.run/plugins/deepseek-harness-tui) |
 | [@your-scope/dsh-plugin-template](https://github.com/omdsh-dev/plugin-template) | Standalone Cordis plugin template for DeepSeek Harness | [🔗](https://cordis.run/plugins/your-scope-dsh-plugin-template) |
 | [dsh-balance](https://github.com/TwotwoPiggy/dsh-balance) | DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗 | [🔗](https://cordis.run/plugins/dsh-balance) |
@@ -306,8 +306,8 @@ and `dsh.bundle` declaration, listed on [cordis.run](https://cordis.run).
 | [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) | Branch-based editing, rerolling, retrying, and version navigation for DeepSeek Harness conversations | [🔗](https://cordis.run/plugins/dsh-message-edit) |
 | [dsh-open-in-vscode](https://github.com/omdsh-dev/dsh-open-in-vscode) | Open a workspace directory in VS Code from the web GUI: an Open in VSCode row in every workspace's overflow menu | [🔗](https://cordis.run/plugins/dsh-open-in-vscode) |
 | [dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) | dsh web GUI skill hub: browse/search all local skills, per-skill/group toggles, install-time audit (hidden chars, pip… | [🔗](https://cordis.run/plugins/dsh-skill-hub) |
-| [dsh-share](https://github.com/hellodigua/dsh-share) | Share DSH Q&As or selected conversation groups as PNG or Markdown. | [🔗](https://cordis.run/plugins/dsh-external-dsh-share) |
 | [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) | Cross-instance message/event handoff plugins for DeepSeek Harness (DSH): interconnect service + model-facing tools + … | [🔗](https://cordis.run/plugins/dsh-interconnect) |
+| [dsh-share](https://github.com/hellodigua/dsh-share) | Share DSH Q&As or selected conversation groups as PNG or Markdown. | [🔗](https://cordis.run/plugins/dsh-external-dsh-share) |
 | [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | Four-source migration wizard: copy Claude Code, Codex, OpenCode and Hermes sessions, memories, skills, instructions a… | [🔗](https://cordis.run/plugins/dsh-claude-move) |
 | [dsh-mcp-manager](https://github.com/hyqhyq3/dsh-mcp-manager) | MCP server manager for DeepSeek Harness: OAuth/stdio servers, workspace isolation, and an opt-in on-demand tool broker | [🔗](https://cordis.run/plugins/dsh-mcp-manager) |
 | [@dsh-external/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) | 人类 cannot live without 表情包：让 DSH 和用户在 WebUI 里发表情 | [🔗](https://cordis.run/plugins/dsh-external-dsh-stickers) |

@@ -41,8 +41,8 @@
 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 深度整合 Mnemon 与 DeepSeek Harness，为 DSH 提供完整的本地优先三层记忆：运行时内存、可搜索文档及受监督的记忆空间 | [🔗](https://cordis.run/plugins/dsh-mnemon) |
 | [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) | 为DeepSeek Harness网页界面提供Codex风格的@路径引用：搜索工作区路径，而不注入文件内容 | [🔗](https://cordis.run/plugins/dsh-at-file) |
 | [dsh-auto-review](https://github.com/perrylink/dsh-auto-review) | Second-model AI auto-review for DeepSeek Harness approval requests: a read-on… | [🔗](https://cordis.run/plugins/dsh-auto-review) |
-| [dsh-memento](https://github.com/PerryLink/dsh-memento) | 有界、分层、审批门控、可审计的跨会话记忆，为 DeepSeek Harness 而设——一种能力接缝（ctx.memory 服务 + 本地 SQLite … | [🔗](https://cordis.run/plugins/dsh-memento) |
 | [dsh-permission-rules](https://github.com/perrylink/dsh-permission-rules) | Declarative Claude Code-style permission rules plus a Codex-style process-lev… | [🔗](https://cordis.run/plugins/dsh-permission-rules) |
+| [dsh-memento](https://github.com/PerryLink/dsh-memento) | 有界、分层、审批门控、可审计的跨会话记忆，为 DeepSeek Harness 而设——一种能力接缝（ctx.memory 服务 + 本地 SQLite … | [🔗](https://cordis.run/plugins/dsh-memento) |
 | [dsh-notification](https://github.com/omdsh-dev/dsh-notification) | 当 DeepSeek Harness 完成一轮时发送浏览器桌面通知：可按结果配置开关，支持包含/排除关键词规则，通过浏览器 Notification AP… | [🔗](https://cordis.run/plugins/dsh-notification) |
 | [@vlln/dsh-navbar](https://github.com/vlln/dsh-navbar) | 对话节点导航条——user 消息快速跳转（自渲染 DOM，官方 client 通道） | [🔗](https://cordis.run/plugins/dsh-external-dsh-navbar) |
 | [dsh-lsp-actions](https://github.com/perrylink/dsh-lsp-actions) | DeepSeek Harness 的 LSP 操作接口：通过语言服务器提供诊断、格式化、补全、代码操作、符号、签名帮助、内联提示与重命名工具，并辅以 ls… | [🔗](https://cordis.run/plugins/dsh-lsp-actions) |
@@ -205,9 +205,9 @@
 | [@dsh-external/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) | 适用于 DSH Web 的 Git 审查、终端和文件工作区面板 | [🔗](https://cordis.run/plugins/dsh-external-dsh-side-panel) |
 | [@deepseek-ai/dsh-deepresearch](https://github.com/havingautism/dsh-deepresearch) | 独立、证据优先的研究工作流，具备持久状态和自带网页视图 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-deepresearch) |
 | [@xilin3/dsh-prompt-persona](https://github.com/Xilin3/dsh-prompt-persona) | DSH 插件：在设置页可视化编辑系统提示词（deployment persona），支持实时预览与保存 | [🔗](https://cordis.run/plugins/xilin3-dsh-prompt-persona) |
+| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [@dsh-external/dsh-plannotator](https://github.com/titanwings/dsh-plannotator) | DeepSeek Harness 的非官方 Plannotator 集成：可内联注释计划，并向等待中的编码代理返回结构化反馈 | [🔗](https://cordis.run/plugins/dsh-external-dsh-plannotator) |
 | [dsh-explain](https://github.com/yuezengwu/dsh-explain) | DSH学习模式插件，具备全局本地优先学习线程 | [🔗](https://cordis.run/plugins/dsh-explain) |
-| [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [deepseek-harness-tui](https://github.com/gxinxing/deepseek-harness-tui) | 用于 DeepSeek Harness (dsh) 的交互式终端聊天 TUI | [🔗](https://cordis.run/plugins/deepseek-harness-tui) |
 | [@your-scope/dsh-plugin-template](https://github.com/omdsh-dev/plugin-template) | DeepSeek Harness 的独立 Cordis 插件模板 | [🔗](https://cordis.run/plugins/your-scope-dsh-plugin-template) |
 | [dsh-balance](https://github.com/TwotwoPiggy/dsh-balance) | DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗 | [🔗](https://cordis.run/plugins/dsh-balance) |
@@ -305,8 +305,8 @@
 | [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) | 为 DeepSeek Harness 对话提供分支编辑、重新生成、重试及版本导航功能 | [🔗](https://cordis.run/plugins/dsh-message-edit) |
 | [dsh-open-in-vscode](https://github.com/omdsh-dev/dsh-open-in-vscode) | 从 Web 界面在 VS Code 中打开工作区目录：每个工作区的溢出菜单里都会添加一个"在 VS Code 中打开"选项 | [🔗](https://cordis.run/plugins/dsh-open-in-vscode) |
 | [dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) | DeepSeek Harness (dsh) 的 GUI 内技能中心：浏览来自官方 ctx.skills 注册表的完整本地技能目录（所有根 + 第三方提供… | [🔗](https://cordis.run/plugins/dsh-skill-hub) |
-| [dsh-share](https://github.com/hellodigua/dsh-share) | 将DSH对话轮次分享为PNG图片 | [🔗](https://cordis.run/plugins/dsh-external-dsh-share) |
 | [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) | DeepSeek Harness (DSH) 跨实例消息/事件交接插件：互联服务 + 模型侧工具 | [🔗](https://cordis.run/plugins/dsh-interconnect) |
+| [dsh-share](https://github.com/hellodigua/dsh-share) | 将DSH对话轮次分享为PNG图片 | [🔗](https://cordis.run/plugins/dsh-external-dsh-share) |
 | [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | 将 Claude Code 中的转录内容、记忆、技能和 CLAUDE.md 文件复制到 DeepSeek Harness 中，以可恢复的会话形式保存——每… | [🔗](https://cordis.run/plugins/dsh-claude-move) |
 | [dsh-mcp-manager](https://github.com/hyqhyq3/dsh-mcp-manager) | DeepSeek Harness 的 MCP 服务器管理器：设置 → MCP 页面，支持 HTTP（OAuth PKCE + 动态客户端注册，或静态令牌）… | [🔗](https://cordis.run/plugins/dsh-mcp-manager) |
 | [@dsh-external/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) | 人类离不开表情包：让 DSH 和用户在 WebUI 里发表情 | [🔗](https://cordis.run/plugins/dsh-external-dsh-stickers) |
