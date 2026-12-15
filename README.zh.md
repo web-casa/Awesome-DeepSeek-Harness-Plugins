@@ -305,10 +305,10 @@
 | [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) | 为 DeepSeek Harness 对话提供分支编辑、重新生成、重试及版本导航功能 | [🔗](https://cordis.run/plugins/dsh-message-edit) |
 | [dsh-open-in-vscode](https://github.com/omdsh-dev/dsh-open-in-vscode) | 从 Web 界面在 VS Code 中打开工作区目录：每个工作区的溢出菜单里都会添加一个"在 VS Code 中打开"选项 | [🔗](https://cordis.run/plugins/dsh-open-in-vscode) |
 | [dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) | DeepSeek Harness (dsh) 的 GUI 内技能中心：浏览来自官方 ctx.skills 注册表的完整本地技能目录（所有根 + 第三方提供… | [🔗](https://cordis.run/plugins/dsh-skill-hub) |
-| [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) | DeepSeek Harness (DSH) 跨实例消息/事件交接插件：互联服务 + 模型侧工具 | [🔗](https://cordis.run/plugins/dsh-interconnect) |
 | [dsh-share](https://github.com/hellodigua/dsh-share) | 将DSH对话轮次分享为PNG图片 | [🔗](https://cordis.run/plugins/dsh-external-dsh-share) |
-| [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | 将 Claude Code 中的转录内容、记忆、技能和 CLAUDE.md 文件复制到 DeepSeek Harness 中，以可恢复的会话形式保存——每… | [🔗](https://cordis.run/plugins/dsh-claude-move) |
+| [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) | DeepSeek Harness (DSH) 跨实例消息/事件交接插件：互联服务 + 模型侧工具 | [🔗](https://cordis.run/plugins/dsh-interconnect) |
 | [dsh-mcp-manager](https://github.com/hyqhyq3/dsh-mcp-manager) | DeepSeek Harness 的 MCP 服务器管理器：设置 → MCP 页面，支持 HTTP（OAuth PKCE + 动态客户端注册，或静态令牌）… | [🔗](https://cordis.run/plugins/dsh-mcp-manager) |
+| [dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | 将 Claude Code 中的转录内容、记忆、技能和 CLAUDE.md 文件复制到 DeepSeek Harness 中，以可恢复的会话形式保存——每… | [🔗](https://cordis.run/plugins/dsh-claude-move) |
 | [@dsh-external/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) | 人类离不开表情包：让 DSH 和用户在 WebUI 里发表情 | [🔗](https://cordis.run/plugins/dsh-external-dsh-stickers) |
 | [dsh-milestone](https://github.com/SnowCrescenter-tech/dsh-milestone) | DeepSeek Harness 的 Git 风格里程碑时间线：悬停查看元数据，点击跳转到任意消息 | [🔗](https://cordis.run/plugins/dsh-milestone) |
 | [@0xsline/dsh-spotlight](https://github.com/0xsline/dsh-spotlight) | 面向 DeepSeek Harness Web 的键盘优先命令面板 | [🔗](https://cordis.run/plugins/dsh-external-dsh-spotlight) |
