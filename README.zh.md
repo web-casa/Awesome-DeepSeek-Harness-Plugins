@@ -41,8 +41,8 @@
 | [dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 深度整合 Mnemon 与 DeepSeek Harness，为 DSH 提供完整的本地优先三层记忆：运行时内存、可搜索文档及受监督的记忆空间 | [🔗](https://cordis.run/plugins/dsh-mnemon) |
 | [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) | 为DeepSeek Harness网页界面提供Codex风格的@路径引用：搜索工作区路径，而不注入文件内容 | [🔗](https://cordis.run/plugins/dsh-at-file) |
 | [dsh-auto-review](https://github.com/perrylink/dsh-auto-review) | Second-model AI auto-review for DeepSeek Harness approval requests: a read-on… | [🔗](https://cordis.run/plugins/dsh-auto-review) |
-| [dsh-permission-rules](https://github.com/perrylink/dsh-permission-rules) | Declarative Claude Code-style permission rules plus a Codex-style process-lev… | [🔗](https://cordis.run/plugins/dsh-permission-rules) |
 | [dsh-memento](https://github.com/PerryLink/dsh-memento) | 有界、分层、审批门控、可审计的跨会话记忆，为 DeepSeek Harness 而设——一种能力接缝（ctx.memory 服务 + 本地 SQLite … | [🔗](https://cordis.run/plugins/dsh-memento) |
+| [dsh-permission-rules](https://github.com/perrylink/dsh-permission-rules) | Declarative Claude Code-style permission rules plus a Codex-style process-lev… | [🔗](https://cordis.run/plugins/dsh-permission-rules) |
 | [dsh-notification](https://github.com/omdsh-dev/dsh-notification) | 当 DeepSeek Harness 完成一轮时发送浏览器桌面通知：可按结果配置开关，支持包含/排除关键词规则，通过浏览器 Notification AP… | [🔗](https://cordis.run/plugins/dsh-notification) |
 | [@vlln/dsh-navbar](https://github.com/vlln/dsh-navbar) | 对话节点导航条——user 消息快速跳转（自渲染 DOM，官方 client 通道） | [🔗](https://cordis.run/plugins/dsh-external-dsh-navbar) |
 | [dsh-lsp-actions](https://github.com/perrylink/dsh-lsp-actions) | DeepSeek Harness 的 LSP 操作接口：通过语言服务器提供诊断、格式化、补全、代码操作、符号、签名帮助、内联提示与重命名工具，并辅以 ls… | [🔗](https://cordis.run/plugins/dsh-lsp-actions) |
@@ -65,6 +65,7 @@
 | [@lhmd/dsh-promotion-toolkit](https://github.com/lhmd/dsh-promotion-toolkit) | DeepSeek Harness 原生推广工具包：将任意长文内容转化为有源可溯、平台原生的推广矩阵 | [🔗](https://cordis.run/plugins/lhmd-dsh-promotion-toolkit) |
 | [@deepseek-ai/dsh-tool-calculator](https://github.com/omdsh-dev/dsh-tool-calculator) | DSH 计算器工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-calculator) |
 | [@dsh-skillport/bundle](https://github.com/Jesse-njx/dsh-skillport) | dsh-skillport — 你已有的每种技能（Claude Code、Codex、Cursor、Gemini CLI）都能在 DSH 中使用：跨 .c… | [🔗](https://cordis.run/plugins/dsh-skillport-bundle) |
+| [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) | 面向 DeepSeek Harness 的结构化、安全 Git 工具族：提供 status/diff/log/branch/stage/commit/st… | [🔗](https://cordis.run/plugins/dsh-tool-git) |
 | [@bill9109/dsh-101](https://github.com/bill9109/dsh-101) | @bill9109/dsh-101 的文档优先阅读器配置包，适用于 DeepSeek Harness：精选、有序、可搜索、可翻译地阅读 DSH 自身文档，… | [🔗](https://cordis.run/plugins/dsh-external-dsh-101) |
 | [@jinhuang712/dsh-survey](https://github.com/jinhuang712/dsh-survey) | 面向DeepSeek Harness的问卷式调查插件：do_a_survey工具可一次提出1-10+个问题（单选/多选/是否/对比/开放类型），支持四种呈… | [🔗](https://cordis.run/plugins/dsh-survey) |
 | [@loserfox/git-identity](https://github.com/LoserFox/dsh-git-identity) | DSH profile bundle：Git 提交固定采用环境自身作者身份（优先 gh CLI 登录账号、GitHub noreply 邮箱），GIT_A… | [🔗](https://cordis.run/plugins/loserfox-git-identity) |
@@ -72,7 +73,6 @@
 | [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [dsh-tavily-search](https://github.com/zhouzhencheng07/dsh-tavily-search) | 基于 Tavily 的搜索提供商（直接调用 Tavily Search API，不消耗 LLM token），用于 DeepSeek Harness 的 … | [🔗](https://cordis.run/plugins/dsh-tavily-search) |
 | [dsh-tool-describe-image](https://github.com/sala003/dsh-tool-describe-image) | DSH插件：describe_image工具 + 浏览器端粘贴图片转文字组件，通过DashScope qwen-vl将图像理解桥接至纯文本模型 | [🔗](https://cordis.run/plugins/dsh-tool-describe-image) |
-| [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) | 面向 DeepSeek Harness 的结构化、安全 Git 工具族：提供 status/diff/log/branch/stage/commit/st… | [🔗](https://cordis.run/plugins/dsh-tool-git) |
 | [shopline-ai-toolkit-dsh](https://github.com/lunw/shopline-ai-toolkit-dsh) | SHOPLINE AI Toolkit for DeepSeek Harness (DSH)：连接官方 SHOPLINE Developer MCP 服务… | [🔗](https://cordis.run/plugins/shopline-ai-toolkit-dsh) |
 | [@deepseek-ai/dsh-tool-stat](https://github.com/omdsh-dev/dsh-tool-stat) | DSH 统计工具：对显式有限数值数组执行描述、百分位、频率与相关性分析；零依赖，结果确定且数值稳定（Neumaier求和 + Welford方差 + 线性… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-stat) |
 | [dsh-find-skill](https://github.com/Moximxxx/dsh-find-skill) | 将 vercel-labs/skills 生态接入 dsh：LLM 驱动的技能搜索、安装与生命周期管理，支持临时/项目/全局范围 | [🔗](https://cordis.run/plugins/dsh-find-skill) |
@@ -183,17 +183,17 @@
 | [@oh-dsh/desktop](https://github.com/hust-open-atom-club/oh-dsh) | Oh-DSH：基于 DeepSeek Harness 的可安装桌面、Web 和 TUI 界面 | [🔗](https://cordis.run/plugins/oh-dsh-desktop) |
 | [@huiliyi37/dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui) | dsh-tianshu-tui：基于 dsh-base 配置的交互式 TUI 层，可作为插件安装（`dsh plugin --profile tui ad… | [🔗](https://cordis.run/plugins/huiliyi37-dsh-tianshu-tui) |
 | [@zseven-w/dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) | DSH 的 OpenPencil 插件，提供精确的多帧预览、交互式画布和受管理的编辑器工作台 | [🔗](https://cordis.run/plugins/zseven-w-dsh-openpencil) |
-| [@yejiming/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) | dsh Web GUI 的 Data Agent：会话级数据库连接（MySQL/PostgreSQL/SQLite）、sqlcmd 工具、data-age… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-data-agent) |
 | [@openmaic/dsh-openmaic](https://github.com/THU-MAIC/dsh-openmaic) | OpenMAIC for DeepSeek Harness：创建课堂，渲染幻灯片、交互组件和教学卡片，外加苏格拉底式教学技能 | [🔗](https://cordis.run/plugins/openmaic-dsh-openmaic) |
+| [@yejiming/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) | dsh Web GUI 的 Data Agent：会话级数据库连接（MySQL/PostgreSQL/SQLite）、sqlcmd 工具、data-age… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-data-agent) |
 | [dsh-codex](https://github.com/Yan-Zero/dsh-codex) | ChatGPT OAuth、Codex 模型、独立搜索及图像输入，适用于 DeepSeek Harness | [🔗](https://cordis.run/plugins/dsh-external-dsh-openai-codex) |
 | [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) | DeepSeek Harness 的增强型持久化网页搜索插件——多引擎路由（DeepSeek/Exa/DDG/Bing/Jina + GitHub/B站/… | [🔗](https://cordis.run/plugins/dsh-web-search-pro) |
 | [dsh-context-doctor](https://github.com/Zhenyu98/dsh-context-doctor) | DSH 上下文注入审计插件：统计 AGENTS.md 指令链、技能目录、工具 schema 及 MCP 工具的 token 开销，识别重复与冲突；内置 C… | [🔗](https://cordis.run/plugins/dsh-context-doctor) |
 | [@huanlin/dsh-plugin-better-sidebar-plugin-office](https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-office) | DSH web 插件：为 better-sidebar 编辑器提供 Office 文件预览器（.docx/.xlsx/.pptx） | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-better-sidebar-plugin-office) |
-| [dsh-ui-status-label](https://github.com/alingalingling/ui-status-label) | 用于 dsh Web 的可配置进行中轮次状态文本：常规设置行，以及用于聊天视图的 conversationStatus provider | [🔗](https://cordis.run/plugins/dsh-ui-status-label) |
 | [@huanlin/dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru) | DSH 插件，将 MinerU 文档解析工具开放给模型，并提供用于配置 API 基础 URL 的 Web UI 设置页面 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-mineru) |
+| [dsh-ui-status-label](https://github.com/alingalingling/ui-status-label) | 用于 dsh Web 的可配置进行中轮次状态文本：常规设置行，以及用于聊天视图的 conversationStatus provider | [🔗](https://cordis.run/plugins/dsh-ui-status-label) |
 | [@openguardrails/dsh-tui](https://github.com/openguardrails/dsh-tui) | 面向DeepSeek Harness智能体的交互式pi-tui终端入口 | [🔗](https://cordis.run/plugins/openguardrails-dsh-tui) |
-| [@dsh-external/dsh-minigames](https://github.com/lhh010/dsh-minigames) | DSH Web UI 右侧小游戏面板：18 款离线小游戏，可扩展游戏注册表 | [🔗](https://cordis.run/plugins/dsh-external-dsh-minigames) |
 | [dsh-advisor](https://github.com/btspoony/dsh-advisor) | dsh 插件包，移植 omp advisor 子系统：采用每会话审查模型，观察主转录并注入按严重程度排序的建议（nit/concern/blocker） | [🔗](https://cordis.run/plugins/dsh-advisor) |
+| [@dsh-external/dsh-minigames](https://github.com/lhh010/dsh-minigames) | DSH Web UI 右侧小游戏面板：18 款离线小游戏，可扩展游戏注册表 | [🔗](https://cordis.run/plugins/dsh-external-dsh-minigames) |
 | [dsh-web-ui-notify](https://github.com/bill9109/dsh-web-ui-notify) | 适用于 DeepSeek Harness 审批、提问和回合完成的桌面通知——这样你在浏览其他标签页时，DSH 和你都不会干等着 | [🔗](https://cordis.run/plugins/bill9109-dsh-web-ui-notify) |
 | [@yejiming/dsh-gomoku](https://github.com/omdsh-dev/dsh-gomoku) | 为 dsh Web 界面开发的五子棋（五连珠）应用：提供 AI 走棋路线、模型目录及默认提示词（节点端），同时包含带棋盘的会话视图标签页（浏览器端） | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-gomoku) |
 | [@dsh-external/dsh-mobile](https://github.com/lehhair/dsh-mobile) | @dsh-external/dsh-mobile 是一款 DSH 移动端 Web UI 插件（PiUI 聊天分页模式）：窄屏下，默认三栏框架变为水平滚动吸… | [🔗](https://cordis.run/plugins/dsh-external-dsh-mobile) |
