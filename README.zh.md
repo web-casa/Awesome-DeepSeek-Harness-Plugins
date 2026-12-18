@@ -64,22 +64,24 @@
 | [@jorinyang/dsh-doctor](https://github.com/jorinyang/dsh-doctor) | DeepSeek Harness 诊断与修复插件：dsh_doctor（只读诊断）和 dsh_doctor_fix（分级安全/依赖/完整修复），解决启动崩… | [🔗](https://cordis.run/plugins/dsh-external-dsh-doctor) |
 | [@lhmd/dsh-promotion-toolkit](https://github.com/lhmd/dsh-promotion-toolkit) | DeepSeek Harness 原生推广工具包：将任意长文内容转化为有源可溯、平台原生的推广矩阵 | [🔗](https://cordis.run/plugins/lhmd-dsh-promotion-toolkit) |
 | [@deepseek-ai/dsh-tool-calculator](https://github.com/omdsh-dev/dsh-tool-calculator) | DSH 计算器工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-calculator) |
+| [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [@dsh-skillport/bundle](https://github.com/Jesse-njx/dsh-skillport) | dsh-skillport — 你已有的每种技能（Claude Code、Codex、Cursor、Gemini CLI）都能在 DSH 中使用：跨 .c… | [🔗](https://cordis.run/plugins/dsh-skillport-bundle) |
 | [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) | 面向 DeepSeek Harness 的结构化、安全 Git 工具族：提供 status/diff/log/branch/stage/commit/st… | [🔗](https://cordis.run/plugins/dsh-tool-git) |
 | [@bill9109/dsh-101](https://github.com/bill9109/dsh-101) | @bill9109/dsh-101 的文档优先阅读器配置包，适用于 DeepSeek Harness：精选、有序、可搜索、可翻译地阅读 DSH 自身文档，… | [🔗](https://cordis.run/plugins/dsh-external-dsh-101) |
 | [@jinhuang712/dsh-survey](https://github.com/jinhuang712/dsh-survey) | 面向DeepSeek Harness的问卷式调查插件：do_a_survey工具可一次提出1-10+个问题（单选/多选/是否/对比/开放类型），支持四种呈… | [🔗](https://cordis.run/plugins/dsh-survey) |
 | [@loserfox/git-identity](https://github.com/LoserFox/dsh-git-identity) | DSH profile bundle：Git 提交固定采用环境自身作者身份（优先 gh CLI 登录账号、GitHub noreply 邮箱），GIT_A… | [🔗](https://cordis.run/plugins/loserfox-git-identity) |
 | [@why913/dshx](https://github.com/why913/dshx) | DeepSeek Harness (dsh) 缺失的伴生 CLI：一条命令管理 MCP 服务器 — add/list/remove/test，支持 dry… | [🔗](https://cordis.run/plugins/why913-dshx) |
-| [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [dsh-tavily-search](https://github.com/zhouzhencheng07/dsh-tavily-search) | 基于 Tavily 的搜索提供商（直接调用 Tavily Search API，不消耗 LLM token），用于 DeepSeek Harness 的 … | [🔗](https://cordis.run/plugins/dsh-tavily-search) |
 | [dsh-tool-describe-image](https://github.com/sala003/dsh-tool-describe-image) | DSH插件：describe_image工具 + 浏览器端粘贴图片转文字组件，通过DashScope qwen-vl将图像理解桥接至纯文本模型 | [🔗](https://cordis.run/plugins/dsh-tool-describe-image) |
 | [shopline-ai-toolkit-dsh](https://github.com/lunw/shopline-ai-toolkit-dsh) | SHOPLINE AI Toolkit for DeepSeek Harness (DSH)：连接官方 SHOPLINE Developer MCP 服务… | [🔗](https://cordis.run/plugins/shopline-ai-toolkit-dsh) |
 | [@deepseek-ai/dsh-tool-stat](https://github.com/omdsh-dev/dsh-tool-stat) | DSH 统计工具：对显式有限数值数组执行描述、百分位、频率与相关性分析；零依赖，结果确定且数值稳定（Neumaier求和 + Welford方差 + 线性… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-stat) |
 | [dsh-find-skill](https://github.com/Moximxxx/dsh-find-skill) | 将 vercel-labs/skills 生态接入 dsh：LLM 驱动的技能搜索、安装与生命周期管理，支持临时/项目/全局范围 | [🔗](https://cordis.run/plugins/dsh-find-skill) |
+| [dsh-plugin-rag](https://github.com/YYTbit/dsh-plugin-rag) | 面向 DeepSeek Harness 的本地知识库 RAG——索引项目文件并搜索相关上下文 | [🔗](https://cordis.run/plugins/dsh-plugin-rag) |
 | [dsh-tool-chaos](https://github.com/cyanseek/dsh-tool-chaos) | 为 DeepSeek Harness 工具流水线提供确定性故障注入、自主韧性实验和机器可读证据 | [🔗](https://cordis.run/plugins/dsh-tool-chaos) |
 | [@detpecca/dsh-llm-wiki](https://github.com/detpecca/dsh-llm-wiki) | DeepSeek Harness 插件 — 由智能体管理 LLM-Wiki 知识库：wiki_search / wiki_read / wiki_stat… | [🔗](https://cordis.run/plugins/detpecca-dsh-llm-wiki) |
 | [@jiesou/dsh-stream-rules](https://github.com/jiesou/dsh-stream-rules) | 按需注入规则，不浪费上下文 | [🔗](https://cordis.run/plugins/dsh-stream-rules) |
 | [@deepseek-ai/dsh-qwen-mm](https://github.com/omdsh-dev/Qwen-MM-Plugins) | Qwen-MM 能力以运行时获取的 Agent 技能和严格的 MCP 工具服务器形式提供 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-qwen-mm) |
+| [dsh-plugin-vision-toolkit](https://github.com/YYTbit/dsh-plugin-vision-toolkit) | DeepSeek Harness 的视觉工具包——为纯文本代理提供 glance、ground、detect、crop 命令行工具，以理解图像 | [🔗](https://cordis.run/plugins/dsh-plugin-vision-toolkit) |
 | [dsh-webbridge](https://github.com/bill9109/dsh-webbridge) | @bill9109/dsh-webbridge 是 DeepSeek Harness 的 Kimi WebBridge 宿主插件：通过本地 kimi-we… | [🔗](https://cordis.run/plugins/bill9109-dsh-webbridge) |
 | [@dsh-voice/bundle](https://github.com/Jesse-njx/dsh-voice) | dsh-voice —— 语音输入，语音输出：口述音频转为用户消息（转写），让智能体朗读回复（播报），并在长时间无头运行时留下离场旁白 | [🔗](https://cordis.run/plugins/dsh-voice-bundle) |
 | [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) | DSH book-to-skill 插件：一个 5 阶段长任务（获取 → 解析 → 理解 → 生成 → 安装），含 3 个人工审核关卡，为代理提供宿主工具… | [🔗](https://cordis.run/plugins/dsh-book2skill) |
@@ -90,7 +92,6 @@
 | [dsh-test-runner](https://github.com/suimi8/dsh-test-runner) | DSH 插件：结构化测试运行工具（test_run）——自动检测 vitest/jest/pytest/node:test，运行测试，为模型解析失败摘要 | [🔗](https://cordis.run/plugins/dsh-test-runner) |
 | [dsh-plugin-graph](https://github.com/erduotong/dsh-plugin-graph) | DeepSeek Harness 的 Web 设置界面：客户端插件的力导向关系图谱 — 展示依赖注入与插槽注册 | [🔗](https://cordis.run/plugins/dsh-plugin-graph) |
 | [dsh-plugin-pkgseek](https://github.com/web-casa/dsh-plugin-pkgseek) | PkgSeek 将 Linux 软件包、命令和 CVE 情报作为 DeepSeek Harness 原生工具提供 | [🔗](https://cordis.run/plugins/dsh-plugin-pkgseek) |
-| [dsh-plugin-rag](https://github.com/YYTbit/dsh-plugin-rag) | 面向 DeepSeek Harness 的本地知识库 RAG——索引项目文件并搜索相关上下文 | [🔗](https://cordis.run/plugins/dsh-plugin-rag) |
 | [dsh-custom-css](https://github.com/AnacondaKC/dsh-custom-css) | DSH WebUI 自定义 CSS 插件：共享样式、冲突保护与本地文件导入 | [🔗](https://cordis.run/plugins/dsh-custom-css) |
 | [@deepseek-ai/dsh-tool-diff](https://github.com/omdsh-dev/dsh-tool-diff) | DSH diff 工具：对文本/JSON/CSV/Markdown 进行结构化比较，生成统一差异并支持内存补丁验证 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-diff) |
 | [@deepseek-ai/dsh-tool-json](https://github.com/omdsh-dev/dsh-tool-json) | DSH JSON 查询工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-json) |
@@ -100,7 +101,6 @@
 | [dsh-chrome](https://github.com/YJSoooooo/dsh-chrome) | DeepSeek Harness 的 Chrome 配置文件桥：通过 chrome_repl 工具、本地 HTTP 桥接器及配套的 WanJuan Chr… | [🔗](https://cordis.run/plugins/dsh-chrome) |
 | [dsh-model-selector](https://github.com/bitterSmilezzz/dsh-model-selector) | DeepSeek Harness model selector upgrade: one-level model & reasoning-effort p… | [🔗](https://cordis.run/plugins/dsh-model-selector) |
 | [dsh-plugin-manager](https://github.com/hrhgit/deepseek-harness-plugin-manager) | DeepSeek Harness (DSH) 和 Cordis 的 Web 插件管理器：用于检查、启用、禁用、分组与管理运行时插件 | [🔗](https://cordis.run/plugins/dsh-plugin-manager) |
-| [dsh-plugin-vision-toolkit](https://github.com/YYTbit/dsh-plugin-vision-toolkit) | DeepSeek Harness 的视觉工具包——为纯文本代理提供 glance、ground、detect、crop 命令行工具，以理解图像 | [🔗](https://cordis.run/plugins/dsh-plugin-vision-toolkit) |
 | [dsh-side-panel](https://github.com/XYZ1024-alt/dsh-side-panel) | DeepSeek Harness 的右侧开发者面板：文件、会话历史与 Git 版本控制 | [🔗](https://cordis.run/plugins/dsh-side-panel) |
 | [@a179-sanae/dsh-code-check](https://github.com/a179-sanae/dsh-code-check) | 针对 DeepSeek Harness 的自动类型检查与 lint 诊断：模型编辑代码后，tsc 在后台运行，code_check 工具报告出错的地方 | [🔗](https://cordis.run/plugins/a179-sanae-dsh-code-check) |
 | [dsh-usage-cost](https://github.com/Dino6021/dsh-usage-cost) | DSH 插件：逐步时间戳 API 使用时间线（usageTimeline 投影）+ DeepSeek V4 Pro 峰值/非峰值成本读数 | [🔗](https://cordis.run/plugins/dsh-usage-cost) |
@@ -230,6 +230,7 @@
 | [dsh-goal-mode](https://github.com/KarlOfLaw/dsh-goal-mode-enhance) | 为 DeepSeek Harness 的网页界面提供一个经过增强的目标管理面板：在输入框上方提供了一个停靠栏，该停靠栏覆盖了目标的完整生命周期（用户可执行… | [🔗](https://cordis.run/plugins/dsh-goal-mode) |
 | [@dsh-external/dsh-archive-viewer](https://github.com/keepermttl/dsh-archive-viewer) | 查看已归档会话的 DSH Web 客户端插件：关键词搜索（含对话内容）、排序、列表/网格排列、双语界面与可配置设置；支持阅读对话日志与下载 ZIP 导出 | [🔗](https://cordis.run/plugins/dsh-external-dsh-archive-viewer) |
 | [dsh-client-ui-frosted-glass](https://github.com/makuralymi/dsh-webUI-Glass-Theme) | dsh 网页界面的全局毛玻璃（背景模糊）主题插件 | [🔗](https://cordis.run/plugins/dsh-client-ui-frosted-glass) |
+| [dsh-plugin-code-review](https://github.com/YYTbit/dsh-plugin-code-review) | 面向 DeepSeek Harness 的结构化代码审查技能——覆盖缺陷、安全、性能、风格 | [🔗](https://cordis.run/plugins/dsh-plugin-code-review) |
 | [dsh-plugin-deepeye](https://github.com/Favio8/dsh-plugin-deepeye) | DeepSeek Harness 原生插件：为纯文本 LLM 提供视觉能力（描述、OCR、VQA、布局分析、剪贴板） | [🔗](https://cordis.run/plugins/dsh-plugin-deepeye) |
 | [dsh-recall](https://github.com/Mongfayi/dsh-recall) | DSH Web UI 的消息撤回：从对话中移除一条消息及其后的所有内容，永久生效，绝不回退代码更改 | [🔗](https://cordis.run/plugins/dsh-recall) |
 | [@xiaoyao-ai/dsh-client-ui-skin-black-whale](https://github.com/147228/dsh-black-whale) | 夕小瑶 × DeepSeek Harness 黑鲸实验室主题皮肤 | [🔗](https://cordis.run/plugins/xiaoyao-ai-dsh-client-ui-skin-black-whale) |
@@ -251,7 +252,6 @@
 | [@deepseek-ai/dsh-client-ui-skin-miku](https://github.com/stushansusu/dsh-miku-skin) | 初音未来（Hatsune Miku）主题皮肤：蓝紫洋红渐变标题栏与按钮、半透明毛玻璃面板与输入框、可自定义背景图，用于 DeepSeek Harness … | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-client-ui-skin-miku) |
 | [dshplug](https://github.com/wuyuanjiang1/dsh2wechat) | DeepSeek Harness 消息桥插件：微信 ClawBot（iLink） | [🔗](https://cordis.run/plugins/dshplug) |
 | [sidesight](https://github.com/ZhuXinAI/sidesight) | 纯文本编码智能体的视觉伴生工具 | [🔗](https://cordis.run/plugins/sidesight) |
-| [dsh-plugin-code-review](https://github.com/YYTbit/dsh-plugin-code-review) | 面向 DeepSeek Harness 的结构化代码审查技能——覆盖缺陷、安全、性能、风格 | [🔗](https://cordis.run/plugins/dsh-plugin-code-review) |
 | [dsh-review-skills](https://github.com/ben7am1n/dsh-review-skills) | 面向DeepSeek Harness的工程规范技能包——包含代码审查、简化、先规划后执行、测试优先和冲突解决，以捆绑技能提供者插件形式交付 | [🔗](https://cordis.run/plugins/dsh-review-skills) |
 | [@chi-hong22/dsh-mdbox](https://github.com/Chi-hong22/dsh-mdbox) | DeepSeek Harness Web composer 的 Markdown 编辑辅助工具：支持通过 Shift+Enter 键继续输入列表项，有序列… | [🔗](https://cordis.run/plugins/dsh-external-dsh-mdbox) |
 | [dsh-openai-codex-oauth](https://github.com/dyuan311/dsh-openai-codex-oauth) | 用于DeepSeek Harness openai-codex模型的ChatGPT Plus/Pro OAuth登录 | [🔗](https://cordis.run/plugins/dsh-openai-codex-oauth) |
@@ -340,6 +340,7 @@
 | [@fakechris/dsh-track](https://github.com/fakechris/dsh-track) | Track Bridge：DeepSeek Harness 嵌入式任务管理引擎 — 决策点协议、捕获墙和类 Linear 问题存储，基于会话事件与存储 KV | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-track) |
 | [@dsh-crosstalk/bundle](https://github.com/Jesse-njx/dsh-crosstalk) | dsh-crosstalk — DSH的跨会话消息传递：机器上任何会话都能列出并与其他会话互发消息，Claude Code风格 | [🔗](https://cordis.run/plugins/dsh-crosstalk-bundle) |
 | [dsh-pixluna](https://github.com/PixLunaLab/dsh-plugin-pixluna) | 适用于DeepSeek Harness的PixLuna图像源工具 | [🔗](https://cordis.run/plugins/dsh-plugin-pixluna) |
+| [dsh-plugin-agent-dashboard](https://github.com/YYTbit/dsh-plugin-agent-dashboard) | DeepSeek Harness 的多智能体仪表盘技能——状态报告、任务追踪、进度可视化 | [🔗](https://cordis.run/plugins/dsh-plugin-agent-dashboard) |
 | [dsh-plugin-codex-bridge](https://github.com/YYTbit/dsh-plugin-codex-bridge) | 将 OpenAI Codex 的记忆、技能和配置桥接到 DeepSeek Harness | [🔗](https://cordis.run/plugins/dsh-plugin-codex-bridge) |
 | [dsh-plugin-cost-tracker](https://github.com/YYTbit/dsh-plugin-cost-tracker) | DeepSeek Harness 的 Token 成本追踪器 -- 跟踪使用量，计算成本，预算警告 | [🔗](https://cordis.run/plugins/dsh-plugin-cost-tracker) |
 | [dsh-plugin-pi-bridge](https://github.com/YYTbit/dsh-plugin-pi-bridge) | 将Pi Agent的技能和配置桥接到DeepSeek Harness | [🔗](https://cordis.run/plugins/dsh-plugin-pi-bridge) |
@@ -351,6 +352,8 @@
 | [@deepseek-ai/dsh-sandbox-microsandbox](https://github.com/omdsh-dev/sandbox-micro) | 故障关闭型微沙箱微虚拟机提供器，及面向模型的客户机工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-sandbox-microsandbox) |
 | [@dsh-community/dsh-deeplink](https://github.com/qyw233/dsh-deeplink) | DSH WebUI 深链：通过 ?session=<会话id> 或 ?workspace=<工程id> 直接打开指定项目对话 | [🔗](https://cordis.run/plugins/dsh-community-dsh-deeplink) |
 | [dsh-mobile-control](https://github.com/PangYiMing/dsh-mobile-control) | 用于控制移动设备（ADB / iOS 模拟器 / WDA）的 DSH 插件 | [🔗](https://cordis.run/plugins/dsh-mobile-control) |
+| [dsh-plugin-auto-docs](https://github.com/YYTbit/dsh-plugin-auto-docs) | DeepSeek Harness自动文档生成技能——README、API文档、更新日志 | [🔗](https://cordis.run/plugins/dsh-plugin-auto-docs) |
+| [dsh-plugin-context-compressor](https://github.com/YYTbit/dsh-plugin-context-compressor) | 面向 DeepSeek Harness 的上下文压缩技能——智能对话摘要 | [🔗](https://cordis.run/plugins/dsh-plugin-context-compressor) |
 | [dsh-report-html](https://github.com/hccccc01333/dsh-report-html) | 从 Markdown、表格和图表数据生成自包含的交互式 HTML 报告 | [🔗](https://cordis.run/plugins/dsh-report-html) |
 | [dsh-conversation-share](https://github.com/bill9109/dsh-conversation-share) | 选取 DeepSeek Harness 对话中的一段内容，将其分享为带品牌标识的 PNG 长图，范围标记可拖拽并带磁吸对齐功能 | [🔗](https://cordis.run/plugins/bill9109-dsh-conversation-share) |
 | [deepseek-harness-plugin-mcp](https://github.com/bobleer/deepseek-harness-plugin-mcp) | MCP 服务器，让任何代理都能发现、安装并运行 DeepSeek Harness 插件 | [🔗](https://cordis.run/plugins/deepseek-harness-plugin-mcp) |
@@ -365,7 +368,6 @@
 | [@smanx/dsh-conversation-indicator](https://github.com/smanx/dsh-conversation-indicator) | DeepSeek Harness 网页 GUI 的对话指示器：对话记录滚动条上的可点击标记，可跳转到相应的消息或轮次 | [🔗](https://cordis.run/plugins/dsh-conversation-indicator) |
 | [qiushi-dsh-evidence-audit](https://github.com/030611/qiushi-dsh-evidence-audit) | 用于DeepSeek Harness的仅观察哈希链证据收据 | [🔗](https://cordis.run/plugins/qiushi-dsh-evidence-audit) |
 | [dsh-claude-marketplace](https://github.com/ben7am1n/dsh-claude-marketplace) | 为 DeepSeek Harness 打造的 Claude Code 兼容层：可将 .claude 技能/命令/代理加载进来，并从 Claude Code… | [🔗](https://cordis.run/plugins/dsh-claude-marketplace) |
-| [dsh-plugin-agent-dashboard](https://github.com/YYTbit/dsh-plugin-agent-dashboard) | DeepSeek Harness 的多智能体仪表盘技能——状态报告、任务追踪、进度可视化 | [🔗](https://cordis.run/plugins/dsh-plugin-agent-dashboard) |
 | [dsh-telemetry-redactor](https://github.com/030611/dsh-telemetry-redactor) | DeepSeek Harness 会话遥测的导出副本脱敏 | [🔗](https://cordis.run/plugins/dsh-telemetry-redactor) |
 | [dsh-token-usage](https://github.com/hashdiana/dsh-token-usage) | dsh（DeepSeek Harness）外部插件：在 Web 设置面板新增「用量统计」页，展示过去 7/15/30 天的 token 用量与估算金额折线… | [🔗](https://cordis.run/plugins/dsh-token-usage) |
 | [dsh-turn-index](https://github.com/Simon314620/dsh-turn-index) | 对话轮次索引：DeepSeek Harness Web GUI 右侧边栏按轮次列出用户提问，点击即可跳转到对应位置 | [🔗](https://cordis.run/plugins/dsh-turn-index) |
@@ -383,8 +385,6 @@
 | [@sakikotgw/pack-agent](https://github.com/sakikoTGW/pack-agent) | 将技能、规则和 MCP 打包成 .pack.zip，并安装到 Claude Code、Codex、Cursor 等工具中 | [🔗](https://cordis.run/plugins/sakikotgw-pack-agent) |
 | [dsh-archive-manager](https://github.com/zimixvx/dsh-archive-manager) | 一个极简的DeepSeek Harness Web插件，用于列出已归档会话，并在用户明确确认后永久删除归档会话目录 | [🔗](https://cordis.run/plugins/dsh-archive-manager) |
 | [dsh-git](https://github.com/walavave/dsh-git) | DeepSeek Harness 的 Git 能力包：结构化 Git 工具、需审批的变更操作，以及自动检查点 | [🔗](https://cordis.run/plugins/dsh-git) |
-| [dsh-plugin-auto-docs](https://github.com/YYTbit/dsh-plugin-auto-docs) | DeepSeek Harness自动文档生成技能——README、API文档、更新日志 | [🔗](https://cordis.run/plugins/dsh-plugin-auto-docs) |
-| [dsh-plugin-context-compressor](https://github.com/YYTbit/dsh-plugin-context-compressor) | 面向 DeepSeek Harness 的上下文压缩技能——智能对话摘要 | [🔗](https://cordis.run/plugins/dsh-plugin-context-compressor) |
 | [dsh-tool-approval](https://github.com/ilharp/dsh-tool-approval) | Deepseek Harness 的手动审批（即"手动模式"/"询问模式"） | [🔗](https://cordis.run/plugins/dsh-tool-approval) |
 | [dsh-effort-config](https://github.com/benzhoupo/dsh-effort-config) | 第三方模型思考努力度配置（DeepSeek Harness 插件）：在设置页为模型声明 reasoningEfforts 档位、路由默认档位与 Anthr… | [🔗](https://cordis.run/plugins/dsh-effort-config) |
 | [dsh-conversation-rewind](https://github.com/DTSFO/dsh-conversation-rewind) | DeepSeek Harness 的仅追加式对话回退与安全消息编辑 | [🔗](https://cordis.run/plugins/dsh-conversation-rewind) |
