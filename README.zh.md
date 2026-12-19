@@ -61,10 +61,10 @@
 | [dsh-code-index](https://github.com/lemonxiny55/dsh-code-index) | Semantic repo index for DeepSeek Harness — tree-sitter symbol index, code sea… | [🔗](https://cordis.run/plugins/dsh-code-index) |
 | [@deepseek-ai/dsh-session-health](https://github.com/omdsh-dev/dsh-session-health) | DSH 会话健康检查器：针对多帧 zstd 会话日志的帧级诊断（撕裂/损坏/空帧检测），零依赖只读扫描器 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-session-health) |
 | [dsh-chrome-devtools](https://github.com/yuzi-ska/DSH-Chrome-devtools) | DeepSeek Harness 配置文件包：Chrome DevTools MCP 集成 — 通过 @deepseek-ai/dsh-mcp-clien… | [🔗](https://cordis.run/plugins/dsh-chrome-devtools) |
+| [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [@jorinyang/dsh-doctor](https://github.com/jorinyang/dsh-doctor) | DeepSeek Harness 诊断与修复插件：dsh_doctor（只读诊断）和 dsh_doctor_fix（分级安全/依赖/完整修复），解决启动崩… | [🔗](https://cordis.run/plugins/dsh-external-dsh-doctor) |
 | [@lhmd/dsh-promotion-toolkit](https://github.com/lhmd/dsh-promotion-toolkit) | DeepSeek Harness 原生推广工具包：将任意长文内容转化为有源可溯、平台原生的推广矩阵 | [🔗](https://cordis.run/plugins/lhmd-dsh-promotion-toolkit) |
 | [@deepseek-ai/dsh-tool-calculator](https://github.com/omdsh-dev/dsh-tool-calculator) | DSH 计算器工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-calculator) |
-| [dsh-plugin-meta-memory](https://github.com/YYTbit/dsh-plugin-meta-memory) | 为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入 | [🔗](https://cordis.run/plugins/dsh-plugin-meta-memory) |
 | [@dsh-skillport/bundle](https://github.com/Jesse-njx/dsh-skillport) | dsh-skillport — 你已有的每种技能（Claude Code、Codex、Cursor、Gemini CLI）都能在 DSH 中使用：跨 .c… | [🔗](https://cordis.run/plugins/dsh-skillport-bundle) |
 | [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) | 面向 DeepSeek Harness 的结构化、安全 Git 工具族：提供 status/diff/log/branch/stage/commit/st… | [🔗](https://cordis.run/plugins/dsh-tool-git) |
 | [@bill9109/dsh-101](https://github.com/bill9109/dsh-101) | @bill9109/dsh-101 的文档优先阅读器配置包，适用于 DeepSeek Harness：精选、有序、可搜索、可翻译地阅读 DSH 自身文档，… | [🔗](https://cordis.run/plugins/dsh-external-dsh-101) |
@@ -209,8 +209,8 @@
 | [@dsh-external/dsh-sidechain](https://github.com/Buyi-wsgzg/dsh-sidechain) | DSH 侧边对话插件：/side 与 /btw 在当前会话的临时分支中开启侧边对话（遵循 Codex /side 与 /btw 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-sidechain) |
 | [dsh-explain](https://github.com/yuezengwu/dsh-explain) | DSH学习模式插件，具备全局本地优先学习线程 | [🔗](https://cordis.run/plugins/dsh-explain) |
 | [deepseek-harness-tui](https://github.com/gxinxing/deepseek-harness-tui) | 用于 DeepSeek Harness (dsh) 的交互式终端聊天 TUI | [🔗](https://cordis.run/plugins/deepseek-harness-tui) |
-| [@your-scope/dsh-plugin-template](https://github.com/omdsh-dev/plugin-template) | DeepSeek Harness 的独立 Cordis 插件模板 | [🔗](https://cordis.run/plugins/your-scope-dsh-plugin-template) |
 | [dsh-balance](https://github.com/TwotwoPiggy/dsh-balance) | DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗 | [🔗](https://cordis.run/plugins/dsh-balance) |
+| [@your-scope/dsh-plugin-template](https://github.com/omdsh-dev/plugin-template) | DeepSeek Harness 的独立 Cordis 插件模板 | [🔗](https://cordis.run/plugins/your-scope-dsh-plugin-template) |
 | [@deepseek-ai/dsh-tui](https://github.com/turtle1999/turtle-ui) | DeepSeek Harness代理的交互式pi-tui终端入口 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tui) |
 | [task-passport](https://github.com/dongsheng123132/task-passport) | 开放任务交接协议及本地存储，用于跨AI工具链的持久状态管理 | [🔗](https://cordis.run/plugins/task-passport) |
 | [dsh-comfyui-canvas](https://github.com/wbin0001/dsh-comfyui-canvas) | Give DeepSeek Harness agents live control of your ComfyUI canvas (local or cl… | [🔗](https://cordis.run/plugins/dsh-comfyui-canvas) |

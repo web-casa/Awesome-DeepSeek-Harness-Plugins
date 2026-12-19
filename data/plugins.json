@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-18",
+  "version": "2026-12-19",
   "total": 349,
-  "generatedAt": "2026-12-18T05:59:39.986Z",
+  "generatedAt": "2026-12-19T05:59:39.215Z",
   "plugins": [
     {
       "slug": "dsh-cc-tui",
@@ -18,7 +18,7 @@
       "license": "MIT",
       "latestVersion": "0.4.2",
       "downloadsCached": 0,
-      "stars": 9156,
+      "stars": 9197,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-cc-tui",
@@ -39,7 +39,7 @@
       "license": "Apache-2.0",
       "latestVersion": "0.97.0",
       "downloadsCached": 0,
-      "stars": 5660,
+      "stars": 5682,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-context",
@@ -60,7 +60,7 @@
       "license": "MIT",
       "latestVersion": "0.35.1",
       "downloadsCached": 0,
-      "stars": 5516,
+      "stars": 5523,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-better-sidebar",
@@ -81,7 +81,7 @@
       "license": "MIT",
       "latestVersion": "3.28.1",
       "downloadsCached": 0,
-      "stars": 5192,
+      "stars": 5198,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @liustack/modlens",
@@ -102,7 +102,7 @@
       "license": "MIT",
       "latestVersion": "5.14.1",
       "downloadsCached": 0,
-      "stars": 4121,
+      "stars": 4135,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @xmanrui/dsh-im",
@@ -123,7 +123,7 @@
       "license": "MIT",
       "latestVersion": "0.1.34",
       "downloadsCached": null,
-      "stars": 3365,
+      "stars": 3383,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/NanmiCoder/dsh-agent-teams",
@@ -144,7 +144,7 @@
       "license": "GPL-2.0",
       "latestVersion": "2.13.4",
       "downloadsCached": 0,
-      "stars": 3360,
+      "stars": 3369,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-pocket",
@@ -165,7 +165,7 @@
       "license": "Apache-2.0",
       "latestVersion": "0.13.0",
       "downloadsCached": 0,
-      "stars": 2161,
+      "stars": 2175,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-image-gen",
@@ -186,7 +186,7 @@
       "license": "MIT",
       "latestVersion": "3.6.2",
       "downloadsCached": 0,
-      "stars": 1322,
+      "stars": 1325,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-vision-router",
@@ -205,9 +205,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "author": "omdsh-dev",
       "license": "MIT",
-      "latestVersion": "0.5.71",
+      "latestVersion": "0.5.72",
       "downloadsCached": 0,
-      "stars": 1282,
+      "stars": 1283,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-mnemon",
@@ -228,7 +228,7 @@
       "license": "MIT",
       "latestVersion": "0.18.2",
       "downloadsCached": null,
-      "stars": 1166,
+      "stars": 1170,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/omdsh-dev/dsh-genui",
@@ -292,7 +292,7 @@
       "license": "BSD-3-Clause",
       "latestVersion": "0.1.7",
       "downloadsCached": null,
-      "stars": 753,
+      "stars": 754,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/Nagi-ovo/dsh-ads",
@@ -376,7 +376,7 @@
       "license": "MIT",
       "latestVersion": "0.26.10",
       "downloadsCached": 0,
-      "stars": 345,
+      "stars": 347,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-chat-import",
@@ -627,9 +627,9 @@
       "repoUrl": "https://github.com/perrylink/dsh-permission-rules",
       "author": "dsh-permission-rules contributors",
       "license": "Apache-2.0",
-      "latestVersion": "0.9.1",
+      "latestVersion": "0.10.0",
       "downloadsCached": 0,
-      "stars": 137,
+      "stars": 139,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-permission-rules",
@@ -657,27 +657,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-computer-use"
     },
     {
-      "slug": "dsh-external-dsh-automation",
-      "name": "@dsh-external/dsh-automation",
-      "nameZh": "@dsh-external/dsh-automation",
-      "description": "Run coding tasks on schedule in fresh Agent sessions, and manage automations from DeepSeek Harness Web or an Agent",
-      "descriptionZh": "在全新的Agent会话中按计划运行编码任务，并通过DeepSeek Harness Web或Agent管理自动化。",
-      "npmPackage": "https://github.com/titanwings/dsh-automation",
-      "categories": [
-        "workflow"
-      ],
-      "repoUrl": "https://github.com/titanwings/dsh-automation",
-      "author": "titanwings",
-      "license": "MIT",
-      "latestVersion": "0.1.7",
-      "downloadsCached": null,
-      "stars": 104,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/titanwings/dsh-automation",
-      "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-automation"
-    },
-    {
       "slug": "dsh-external-dsh-openai-codex",
       "name": "dsh-codex",
       "nameZh": "dsh-codex",
@@ -692,11 +671,32 @@
       "license": "Apache-2.0",
       "latestVersion": "0.3.2",
       "downloadsCached": null,
-      "stars": 103,
+      "stars": 104,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/Yan-Zero/dsh-codex",
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-openai-codex"
+    },
+    {
+      "slug": "dsh-external-dsh-automation",
+      "name": "@dsh-external/dsh-automation",
+      "nameZh": "@dsh-external/dsh-automation",
+      "description": "Run coding tasks on schedule in fresh Agent sessions, and manage automations from DeepSeek Harness Web or an Agent",
+      "descriptionZh": "在全新的Agent会话中按计划运行编码任务，并通过DeepSeek Harness Web或Agent管理自动化。",
+      "npmPackage": "https://github.com/titanwings/dsh-automation",
+      "categories": [
+        "workflow"
+      ],
+      "repoUrl": "https://github.com/titanwings/dsh-automation",
+      "author": "titanwings",
+      "license": "MIT",
+      "latestVersion": "0.1.7",
+      "downloadsCached": null,
+      "stars": 103,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/titanwings/dsh-automation",
+      "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-automation"
     },
     {
       "slug": "dsh-mcp-panel",
@@ -923,7 +923,7 @@
       "license": "MIT",
       "latestVersion": "0.4.1",
       "downloadsCached": null,
-      "stars": 59,
+      "stars": 60,
       "securityStatus": "clean",
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/hellodigua/dsh-emoji",
@@ -986,7 +986,7 @@
       "license": "AGPL-3.0",
       "latestVersion": "0.4.3",
       "downloadsCached": 0,
-      "stars": 52,
+      "stars": 53,
       "securityStatus": "clean",
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add @huanlin/dsh-plugin-mineru",
@@ -1077,6 +1077,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-navbar"
     },
     {
+      "slug": "dsh-lsp-actions",
+      "name": "dsh-lsp-actions",
+      "nameZh": "dsh-lsp-actions",
+      "description": "LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename tools over language servers, plus the editor action protocol (lsp.actions.*) that makes the plugin the IDE integra",
+      "descriptionZh": "DeepSeek Harness 的 LSP 操作接口：通过语言服务器提供诊断、格式化、补全、代码操作、符号、签名帮助、内联提示与重命名工具，并辅以 lsp.actions.* 编辑器操作协议，使该插件成为 IDE 集成层。",
+      "npmPackage": "dsh-lsp-actions",
+      "categories": [
+        "dev-assistant"
+      ],
+      "repoUrl": "https://github.com/perrylink/dsh-lsp-actions",
+      "author": "PerryLink",
+      "license": "Apache-2.0",
+      "latestVersion": "0.5.33",
+      "downloadsCached": 0,
+      "stars": 45,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add dsh-lsp-actions",
+      "cordisUrl": "https://cordis.run/plugins/dsh-lsp-actions"
+    },
+    {
       "slug": "dsh-external-dsh-share",
       "name": "dsh-share",
       "nameZh": "dsh-share",
@@ -1117,27 +1138,6 @@
       "sourceType": "registry",
       "installCommand": "dsh plugin --profile <name> add dsh-interconnect",
       "cordisUrl": "https://cordis.run/plugins/dsh-interconnect"
-    },
-    {
-      "slug": "dsh-lsp-actions",
-      "name": "dsh-lsp-actions",
-      "nameZh": "dsh-lsp-actions",
-      "description": "LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename tools over language servers, plus the editor action protocol (lsp.actions.*) that makes the plugin the IDE integra",
-      "descriptionZh": "DeepSeek Harness 的 LSP 操作接口：通过语言服务器提供诊断、格式化、补全、代码操作、符号、签名帮助、内联提示与重命名工具，并辅以 lsp.actions.* 编辑器操作协议，使该插件成为 IDE 集成层。",
-      "npmPackage": "dsh-lsp-actions",
-      "categories": [
-        "dev-assistant"
-      ],
-      "repoUrl": "https://github.com/perrylink/dsh-lsp-actions",
-      "author": "PerryLink",
-      "license": "Apache-2.0",
-      "latestVersion": "0.5.33",
-      "downloadsCached": 0,
-      "stars": 44,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add dsh-lsp-actions",
-      "cordisUrl": "https://cordis.run/plugins/dsh-lsp-actions"
     },
     {
       "slug": "dsh-advisor",
@@ -1215,7 +1215,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-claude-move",
       "author": "PerryLink",
       "license": "Apache-2.0",
-      "latestVersion": "0.4.27",
+      "latestVersion": "0.4.29",
       "downloadsCached": 0,
       "stars": 37,
       "securityStatus": "clean",
@@ -1245,6 +1245,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-minigames"
     },
     {
+      "slug": "anweat-dsh-browser",
+      "name": "@anweat/dsh-browser",
+      "nameZh": "@anweat/dsh-browser",
+      "description": "Browser runtime plugin for DeepSeek Harness (scoped @anweat) — ships Playwright and Patchright, uses your system Chrome / Edge (or a Playwright Chromium you install), optionally drives OpenCLI site adapters, exposes a `browser` service and interactive bro",
+      "descriptionZh": "Self-contained browser runtime plugin for DeepSeek Harness (scoped @anweat) — bundles Playwright (chromium) and OpenCLI as plugin-local dependencies (with global-reuse fallback), exposes a `browser` service and interactive browser tools.",
+      "npmPackage": "@anweat/dsh-browser",
+      "categories": [
+        "data-integration"
+      ],
+      "repoUrl": "https://github.com/anweat/dsh-browser",
+      "author": null,
+      "license": "MIT",
+      "latestVersion": "0.3.2",
+      "downloadsCached": 0,
+      "stars": 35,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add @anweat/dsh-browser",
+      "cordisUrl": "https://cordis.run/plugins/anweat-dsh-browser"
+    },
+    {
       "slug": "dsh-external-dsh-deep-research",
       "name": "@dsh-external/dsh-deep-research",
       "nameZh": "@dsh-external/dsh-deep-research",
@@ -1264,27 +1285,6 @@
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/omdsh-dev/dsh-deep-research",
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-deep-research"
-    },
-    {
-      "slug": "anweat-dsh-browser",
-      "name": "@anweat/dsh-browser",
-      "nameZh": "@anweat/dsh-browser",
-      "description": "Browser runtime plugin for DeepSeek Harness (scoped @anweat) — ships Playwright and Patchright, uses your system Chrome / Edge (or a Playwright Chromium you install), optionally drives OpenCLI site adapters, exposes a `browser` service and interactive bro",
-      "descriptionZh": "Self-contained browser runtime plugin for DeepSeek Harness (scoped @anweat) — bundles Playwright (chromium) and OpenCLI as plugin-local dependencies (with global-reuse fallback), exposes a `browser` service and interactive browser tools.",
-      "npmPackage": "@anweat/dsh-browser",
-      "categories": [
-        "data-integration"
-      ],
-      "repoUrl": "https://github.com/anweat/dsh-browser",
-      "author": null,
-      "license": "MIT",
-      "latestVersion": "0.3.2",
-      "downloadsCached": 0,
-      "stars": 34,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add @anweat/dsh-browser",
-      "cordisUrl": "https://cordis.run/plugins/anweat-dsh-browser"
     },
     {
       "slug": "bill9109-dsh-web-ui-notify",
@@ -2085,6 +2085,27 @@
       "cordisUrl": "https://cordis.run/plugins/deepseek-harness-tui"
     },
     {
+      "slug": "dsh-balance",
+      "name": "dsh-balance",
+      "nameZh": "dsh-balance",
+      "description": "DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗",
+      "descriptionZh": "DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗",
+      "npmPackage": "dsh-balance",
+      "categories": [
+        "themes-ui"
+      ],
+      "repoUrl": "https://github.com/TwotwoPiggy/dsh-balance",
+      "author": "TwotwoPiggy",
+      "license": null,
+      "latestVersion": "0.2.9",
+      "downloadsCached": 0,
+      "stars": 13,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add dsh-balance",
+      "cordisUrl": "https://cordis.run/plugins/dsh-balance"
+    },
+    {
       "slug": "dsh-record-replay",
       "name": "dsh-record-replay",
       "nameZh": "dsh-record-replay",
@@ -2169,27 +2190,6 @@
       "cordisUrl": "https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar"
     },
     {
-      "slug": "dsh-balance",
-      "name": "dsh-balance",
-      "nameZh": "dsh-balance",
-      "description": "DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗",
-      "descriptionZh": "DeepSeek 余额实时显示插件: 在 dsh Web UI 输入框下方的统计条(命中率/输入输出 token 行)实时显示账户余额与本次对话的估算消耗",
-      "npmPackage": "dsh-balance",
-      "categories": [
-        "themes-ui"
-      ],
-      "repoUrl": "https://github.com/TwotwoPiggy/dsh-balance",
-      "author": "TwotwoPiggy",
-      "license": null,
-      "latestVersion": "0.2.9",
-      "downloadsCached": 0,
-      "stars": 12,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add dsh-balance",
-      "cordisUrl": "https://cordis.run/plugins/dsh-balance"
-    },
-    {
       "slug": "dsh-external-dsh-better-browser",
       "name": "@dsh-external/dsh-better-browser",
       "nameZh": "@dsh-external/dsh-better-browser",
@@ -2211,6 +2211,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-external-dsh-better-browser"
     },
     {
+      "slug": "codex-plugin-dsh",
+      "name": "codex-plugin-dsh",
+      "nameZh": "codex-plugin-dsh",
+      "description": "Codex App Server model provider plugin for DeepSeek Harness",
+      "descriptionZh": "DeepSeek Harness 的 Codex App Server 模型提供器插件",
+      "npmPackage": "https://github.com/wingoo/codex-plugin-dsh",
+      "categories": [
+        "plugin-productivity"
+      ],
+      "repoUrl": "https://github.com/wingoo/codex-plugin-dsh",
+      "author": "wingoo",
+      "license": "MIT",
+      "latestVersion": "0.1.0",
+      "downloadsCached": null,
+      "stars": 12,
+      "securityStatus": "clean",
+      "sourceType": "github",
+      "installCommand": "dsh plugin --profile <name> add https://github.com/wingoo/codex-plugin-dsh",
+      "cordisUrl": "https://cordis.run/plugins/codex-plugin-dsh"
+    },
+    {
       "slug": "deepseek-ai-dsh-tui",
       "name": "@deepseek-ai/dsh-tui",
       "nameZh": "@deepseek-ai/dsh-tui",
@@ -2230,27 +2251,6 @@
       "sourceType": "github",
       "installCommand": "dsh plugin --profile <name> add https://github.com/turtle1999/turtle-ui",
       "cordisUrl": "https://cordis.run/plugins/deepseek-ai-dsh-tui"
-    },
-    {
-      "slug": "codex-plugin-dsh",
-      "name": "codex-plugin-dsh",
-      "nameZh": "codex-plugin-dsh",
-      "description": "Codex App Server model provider plugin for DeepSeek Harness",
-      "descriptionZh": "DeepSeek Harness 的 Codex App Server 模型提供器插件",
-      "npmPackage": "https://github.com/wingoo/codex-plugin-dsh",
-      "categories": [
-        "plugin-productivity"
-      ],
-      "repoUrl": "https://github.com/wingoo/codex-plugin-dsh",
-      "author": "wingoo",
-      "license": "MIT",
-      "latestVersion": "0.1.0",
-      "downloadsCached": null,
-      "stars": 11,
-      "securityStatus": "clean",
-      "sourceType": "github",
-      "installCommand": "dsh plugin --profile <name> add https://github.com/wingoo/codex-plugin-dsh",
-      "cordisUrl": "https://cordis.run/plugins/codex-plugin-dsh"
     },
     {
       "slug": "huanlin-dsh-plugin-interpreters",
@@ -2715,6 +2715,27 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-meta-orchestrator"
     },
     {
+      "slug": "dsh-plugin-meta-memory",
+      "name": "dsh-plugin-meta-memory",
+      "nameZh": "dsh-plugin-meta-memory",
+      "description": "Structured long-term memory system for DeepSeek Harness -- unit-based brief/full pairs with auto-injection",
+      "descriptionZh": "为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入",
+      "npmPackage": "dsh-plugin-meta-memory",
+      "categories": [
+        "dev-assistant"
+      ],
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-meta-memory",
+      "author": "YYTbit",
+      "license": "MIT",
+      "latestVersion": "0.1.1",
+      "downloadsCached": 0,
+      "stars": 8,
+      "securityStatus": "clean",
+      "sourceType": "registry",
+      "installCommand": "dsh plugin --profile <name> add dsh-plugin-meta-memory",
+      "cordisUrl": "https://cordis.run/plugins/dsh-plugin-meta-memory"
+    },
+    {
       "slug": "dsh-cowork-chatnode-wechat",
       "name": "@dsh-cowork/chatnode-wechat",
       "nameZh": "@dsh-cowork/chatnode-wechat",
@@ -2925,27 +2946,6 @@
       "cordisUrl": "https://cordis.run/plugins/dsh-diff-stat"
     },
     {
-      "slug": "dsh-plugin-meta-memory",
-      "name": "dsh-plugin-meta-memory",
-      "nameZh": "dsh-plugin-meta-memory",
-      "description": "Structured long-term memory system for DeepSeek Harness -- unit-based brief/full pairs with auto-injection",
-      "descriptionZh": "为 DeepSeek Harness 打造的结构化长期记忆系统——基于单元的简要/完整配对，支持自动注入",
-      "npmPackage": "dsh-plugin-meta-memory",
-      "categories": [
-        "dev-assistant"
-      ],
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-meta-memory",
-      "author": "YYTbit",
-      "license": "MIT",
-      "latestVersion": "0.1.1",
-      "downloadsCached": 0,
-      "stars": 7,
-      "securityStatus": "clean",
-      "sourceType": "registry",
-      "installCommand": "dsh plugin --profile <name> add dsh-plugin-meta-memory",
-      "cordisUrl": "https://cordis.run/plugins/dsh-plugin-meta-memory"
-    },
-    {
       "slug": "dsh-session-hub",
       "name": "dsh-session-hub",
       "nameZh": "dsh-session-hub",
@@ -3096,7 +3096,7 @@
       "slug": "dsh-lark-bridge",
       "name": "dsh-lark-bridge",
       "nameZh": "dsh-lark-bridge",
-      "description": "DeepSeek Harness plugin: real-time Feishu/Lark notifications when a DSH session pauses for user interaction (permission asks, questions, fatal errors).",
+      "description": "Feishu/Lark bridge for DeepSeek Harness: group chat notifications, continue sessions from Feishu, and archive documents.",
       "descriptionZh": "DeepSeek Harness插件：当DSH会话因用户交互（权限请求、提问、致命错误）而暂停时，实时发送飞书/Lark通知。",
       "npmPackage": "dsh-lark-bridge",
       "categories": [
@@ -3105,7 +3105,7 @@
       "repoUrl": "https://github.com/imetn/dsh-lark-bridge",
       "author": "imetn",
       "license": "MIT",
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.6.2",
       "downloadsCached": 0,
       "stars": 6,
       "securityStatus": "clean",
@@ -6549,7 +6549,7 @@
       "repoUrl": "https://github.com/RealAlexandreAI/dsh-all-search",
       "author": "RealAlexandreAI",
       "license": "MIT",
-      "latestVersion": "0.2.28",
+      "latestVersion": "0.2.29",
       "downloadsCached": 0,
       "stars": 0,
       "securityStatus": "clean",
@@ -6654,7 +6654,7 @@
       "repoUrl": "https://github.com/RealAlexandreAI/dsh-cloudflare-browser-run",
       "author": "RealAlexandreAI",
       "license": "MIT",
-      "latestVersion": "0.2.21",
+      "latestVersion": "0.2.22",
       "downloadsCached": 0,
       "stars": 0,
       "securityStatus": "clean",
