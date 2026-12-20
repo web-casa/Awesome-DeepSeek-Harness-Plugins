@@ -298,8 +298,8 @@
 | [whale-girl](https://github.com/vlln/whale-girl) | DSH Web GUI 内的桌面宠物（QQ 宠物形态） | [🔗](https://cordis.run/plugins/whale-girl) |
 | [@anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) | 为 DeepSeek Harness 提供逐轮对话与工作区回退，由持久化变更账本驱动 | [🔗](https://cordis.run/plugins/dsh-external-turn-rewind) |
 | [@anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) | 为 DeepSeek Harness 打造的以无障碍为先的 macOS 计算机使用能力，包含过期观察保护、应用租约、确认机制、截图和 Web 诊断功能 | [🔗](https://cordis.run/plugins/dsh-external-dsh-computer-use) |
-| [dsh-plugin-template](https://github.com/bugmaker2/dsh-plugin-template) | 用于 DeepSeek Harness 的极简 Hello World 插件模板 | [🔗](https://cordis.run/plugins/dsh-plugin-template) |
 | [@multica-ai/dsh-runtime](https://github.com/forrestchang/dsh-multica-runtime) | 为Multica提供的私有DeepSeek Harness运行时桥接 | [🔗](https://cordis.run/plugins/multica-ai-dsh-runtime) |
+| [dsh-plugin-template](https://github.com/bugmaker2/dsh-plugin-template) | 用于 DeepSeek Harness 的极简 Hello World 插件模板 | [🔗](https://cordis.run/plugins/dsh-plugin-template) |
 | [dsh-github](https://github.com/PivotStackIntelligence/dsh-github) | 为 DeepSeek Harness 提供的抽象 GitHub 能力接缝（ctx.github）—— 提供方注册表、执行时解析、规范化读写词汇、接缝强制差… | [🔗](https://cordis.run/plugins/dsh-github) |
 | [deepseek-pet](https://github.com/keleus/deepseek-pet) | 在DeepSeek Harness Web UI中运行Codex Code Pet包 | [🔗](https://cordis.run/plugins/deepseek-pet) |
 | [dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) | 为 DeepSeek Harness 对话提供分支编辑、重新生成、重试及版本导航功能 | [🔗](https://cordis.run/plugins/dsh-message-edit) |
