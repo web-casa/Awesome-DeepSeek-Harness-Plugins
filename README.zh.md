@@ -199,8 +199,8 @@
 | [@dsh-external/dsh-mobile](https://github.com/lehhair/dsh-mobile) | @dsh-external/dsh-mobile 是一款 DSH 移动端 Web UI 插件（PiUI 聊天分页模式）：窄屏下，默认三栏框架变为水平滚动吸… | [🔗](https://cordis.run/plugins/dsh-external-dsh-mobile) |
 | [@dsh-external/dsh-diff-viewer](https://github.com/lehhair/dsh-diff-viewer) | DSH diff-viewer 插件：PiUI 风格的视觉 diff 界面（分屏/统一、变更栏、行号、词级标记、折叠上下文、窗口化渲染），替代 write… | [🔗](https://cordis.run/plugins/dsh-external-dsh-diff-viewer) |
 | [dsh-custom-tool](https://github.com/omdsh-dev/dsh-custom-tool) | DSH 自定义工具：在设置界面中使用 Monaco 编辑器管理用户自定义的 JavaScript 工具；模型通过 custom_tool_create 创… | [🔗](https://cordis.run/plugins/dsh-custom-tool) |
-| [@dingyi222666/dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) | 面向 dsh Web GUI 的 Claude Code 风格聚焦视图：对话的浓缩阅读界面——工具调用折叠为可展开的指标摘要、聊天 1:1 行级界面，以及… | [🔗](https://cordis.run/plugins/dingyi222666-dsh-focus-chat) |
 | [dsh-drag-and-drop](https://github.com/bill9109/dsh-drag-and-drop) | 将本地文件拖入 DSH Web UI，即可插入其原始文件系统路径，无需上传或复制 | [🔗](https://cordis.run/plugins/bill9109-dsh-drag-and-drop) |
+| [@dingyi222666/dsh-focus-chat](https://github.com/dingyi222666/dsh-focus-chat) | 面向 dsh Web GUI 的 Claude Code 风格聚焦视图：对话的浓缩阅读界面——工具调用折叠为可展开的指标摘要、聊天 1:1 行级界面，以及… | [🔗](https://cordis.run/plugins/dingyi222666-dsh-focus-chat) |
 | [@huanlin/dsh-plugin-yet-another-subagent](https://github.com/HuanLinOTO/dsh-plugin-yet-another-subagent) | 可配置的子代理预设，支持 Web UI 设置、实时工具调用/令牌显示与点击跳转子会话 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-yet-another-subagent) |
 | [@dsh-external/dsh-side-panel](https://github.com/ccq1/dsh-side-panel) | 适用于 DSH Web 的 Git 审查、终端和文件工作区面板 | [🔗](https://cordis.run/plugins/dsh-external-dsh-side-panel) |
 | [@deepseek-ai/dsh-deepresearch](https://github.com/havingautism/dsh-deepresearch) | 独立、证据优先的研究工作流，具备持久状态和自带网页视图 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-deepresearch) |
