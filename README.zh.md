@@ -96,6 +96,7 @@
 | [@deepseek-ai/dsh-tool-diff](https://github.com/omdsh-dev/dsh-tool-diff) | DSH diff 工具：对文本/JSON/CSV/Markdown 进行结构化比较，生成统一差异并支持内存补丁验证 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-diff) |
 | [@deepseek-ai/dsh-tool-json](https://github.com/omdsh-dev/dsh-tool-json) | DSH JSON 查询工具 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-json) |
 | [@deepseek-ai/dsh-tool-schema](https://github.com/omdsh-dev/dsh-tool-schema) | DSH JSON Schema 验证工具：校验、失败路径、静态解释、仅默认值规范化；零网络、零动态代码，带资源限制和模式 ReDoS 工作预算 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-schema) |
+| [dsh-dev-actions](https://github.com/skitse/dsh-dev-actions) | AI 将重复的开发命令、提示词和指令转化为一键执行的 DeepSeek Harness 操作 | [🔗](https://cordis.run/plugins/dsh-dev-actions) |
 | [dsh-wikilink](https://github.com/zhaoscsc/dsh-wikilink) | 为 DeepSeek Harness 网页界面添加 Obsidian 风格的 [[wikilink]] 提及功能：在输入框中键入 [[ 即可模糊搜索笔记标… | [🔗](https://cordis.run/plugins/dsh-wikilink) |
 | [dsh-bisect-debug](https://github.com/PangYiMing/dsh-bisect-debug) | 以代码 / 边界 / 提交（git bisect run）三种模式二分定位 bug 根因 | [🔗](https://cordis.run/plugins/dsh-bisect-debug) |
 | [dsh-chrome](https://github.com/YJSoooooo/dsh-chrome) | DeepSeek Harness 的 Chrome 配置文件桥：通过 chrome_repl 工具、本地 HTTP 桥接器及配套的 WanJuan Chr… | [🔗](https://cordis.run/plugins/dsh-chrome) |
@@ -106,7 +107,6 @@
 | [dsh-usage-cost](https://github.com/Dino6021/dsh-usage-cost) | DSH 插件：逐步时间戳 API 使用时间线（usageTimeline 投影）+ DeepSeek V4 Pro 峰值/非峰值成本读数 | [🔗](https://cordis.run/plugins/dsh-usage-cost) |
 | [@dsh-memory/bundle](https://github.com/Jesse-njx/dsh-memory) | dsh-memory —— 基于 DSH 无损会话日志的引用记忆：会话后将内容提炼为可人工审计的 Markdown 文件，配有紧凑的召回索引、memory… | [🔗](https://cordis.run/plugins/dsh-memory-bundle) |
 | [@ohmydsh/runtime](https://github.com/omdsh-dev/omdsh-runtime) | 轻量级OMDSH Runtime，用于官方Profile组合、候选生成、恢复及Workshop集成 | [🔗](https://cordis.run/plugins/omdsh-runtime) |
-| [dsh-dev-actions](https://github.com/skitse/dsh-dev-actions) | AI 将重复的开发命令、提示词和指令转化为一键执行的 DeepSeek Harness 操作 | [🔗](https://cordis.run/plugins/dsh-dev-actions) |
 | [@deepseek-ai/dsh-tool-search](https://github.com/vibeinging/dsh-tool-search) | 实验性逐代理工具发现与渐进式模式披露 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-tool-search) |
 | [@yangzhe1003/dsh-web-search-firecrawl](https://github.com/yangzhe1003/dsh-web-search-firecrawl) | 由Firecrawl驱动的搜索提供程序，用于DeepSeek Harness的web能力接口（ctx.web） | [🔗](https://cordis.run/plugins/yangzhe1003-dsh-web-search-firecrawl) |
 | [dsh-all-search](https://github.com/RealAlexandreAI/dsh-all-search) | DeepSeek Harness 插件：由 AnySearch 驱动的网络搜索提供程序，通过单一 MCP 网关聚合 exa、tavily 和 firecr… | [🔗](https://cordis.run/plugins/dsh-all-search) |
@@ -324,10 +324,10 @@
 | [@huanlin/dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) | 提供 run_python 和 run_node 工具，支持配置解释器路径；设置卡片（通过 /interpreters/api HTTP 路由）让用户设定… | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-interpreters) |
 | [dsh-plugin-claude-bridge](https://github.com/YYTbit/dsh-plugin-claude-bridge) | 将 Claude Code 的记忆、技能和配置桥接到 DeepSeek Harness — 零迁移，完全兼容 | [🔗](https://cordis.run/plugins/dsh-plugin-claude-bridge) |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | BitFun 与 DSH ACP 交互对接插件：通过 Agent Client Protocol 将 BitFun agent（https://githu… | [🔗](https://cordis.run/plugins/dsh-acp-for-bitfun) |
+| [@zerohackz/dsh-openflowframes](https://github.com/ZeroHackz/OpenFlowFrames) | DeepSeek Harness 插件，将 OpenFlowFrames 视频帧插值（RIFE）封装为智能体工具 | [🔗](https://cordis.run/plugins/zerohackz-dsh-openflowframes) |
 | [@huanlin/dsh-plugin-auto-blame](https://github.com/HuanLinOTO/dsh-plugin-auto-blame) | Auto-blame：当一轮对话结束时，向 LLM 请求三个毒舌的后续提示，并以点击即可发送的气泡形式显示在输入框上方 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-auto-blame) |
 | [nowledge-mem-deepseek-harness](https://github.com/nowledge-co/nowledge-mem-deepseek-harness) | 用于 Nowledge Mem 的社区 DeepSeek Harness 捆绑包：Context Bundle、提示时召回、Mem MCP 工具和 DSH… | [🔗](https://cordis.run/plugins/nowledge-mem-deepseek-harness) |
 | [dsh-blue-whale-maid](https://github.com/yuxino/dsh-blue-whale-maid) | 蓝鲸女仆 — 一款适用于 DeepSeek Harness 网页 GUI 的桌面像素宠物（画师：simashui @ codex-pets.net） | [🔗](https://cordis.run/plugins/dsh-blue-whale-maid) |
-| [@zerohackz/dsh-openflowframes](https://github.com/ZeroHackz/OpenFlowFrames) | DeepSeek Harness 插件，将 OpenFlowFrames 视频帧插值（RIFE）封装为智能体工具 | [🔗](https://cordis.run/plugins/zerohackz-dsh-openflowframes) |
 | [@huanlin/dsh-plugin-d399](https://github.com/HuanLinOTO/dsh-plugin-d399) | 贪玩蓝鲸 — 模型生成时右下角弹出小游戏菜单（wordle / 消消乐，可拓展游戏注册表） | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-d399) |
 | [@huanlin/dsh-plugin-sleep](https://github.com/HuanLinOTO/dsh-plugin-sleep) | DSH 插件，提供单一的 `sleep` 工具，让模型可按配置的毫秒数暂停，并支持取消 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-sleep) |
 | [dsh-agent-message](https://github.com/GengDaPeng/dsh-agent-message) | 跨会话 Agent 通信：让 DeepSeek Harness 里不同的 Agent 会话互相收发消息 | [🔗](https://cordis.run/plugins/dsh-agent-message) |
