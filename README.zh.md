@@ -215,11 +215,11 @@
 | [task-passport](https://github.com/dongsheng123132/task-passport) | 开放任务交接协议及本地存储，用于跨AI工具链的持久状态管理 | [🔗](https://cordis.run/plugins/task-passport) |
 | [dsh-comfyui-canvas](https://github.com/wbin0001/dsh-comfyui-canvas) | Give DeepSeek Harness agents live control of your ComfyUI canvas (local or cl… | [🔗](https://cordis.run/plugins/dsh-comfyui-canvas) |
 | [@dsh-external/dsh-split-panes](https://github.com/lehhair/dsh-split-panes) | DSH 分栏对话插件：PiUI 风格的多窗格对话界面 —— 支持分栏/堆叠窗格、每窗格会话、侧边栏会话拖放、单行融合页头 | [🔗](https://cordis.run/plugins/dsh-external-dsh-split-panes) |
-| [@dsh-cowork/chatnode-wechat](https://github.com/Jesse-njx/dsh-chatnode-wechat) | 通过微信与DSH智能体聊天、监控和审批——用于DeepSeek Harness的iLink网关+对话节点捆绑包 | [🔗](https://cordis.run/plugins/dsh-cowork-chatnode-wechat) |
 | [@vlln/dsh-task-status](https://github.com/vlln/dsh-task-status) | 后台任务状态条——对话输入区上方的任务进度 UI（官方 dock 槽 + Node 轮询路由） | [🔗](https://cordis.run/plugins/dsh-external-dsh-task-status) |
 | [dsh-huadong-bianzuqi](https://github.com/zjl88858/dsh-huadongbianzuqi) | DeepSeek Harness 前端插件：滑动变阻器 | [🔗](https://cordis.run/plugins/dsh-huadong-bianzuqi) |
 | [dsh-diff-stat](https://github.com/haoyueqin/dsh-diff-stat) | Inline +N −M diff badges on edit/write tool rows and a per-turn file change s… | [🔗](https://cordis.run/plugins/dsh-diff-stat) |
 | [dsh-session-hub](https://github.com/Asaiuta/dsh-session-hub) | 在单个面板中聚合并原生控制多个远程 dsh Web 服务器上的 DeepSeek Harness 会话：服务器注册、合并会话列表、历史记录、提示、取消、重… | [🔗](https://cordis.run/plugins/dsh-session-hub) |
+| [@dsh-cowork/chatnode-wechat](https://github.com/Jesse-njx/dsh-chatnode-wechat) | 通过微信与DSH智能体聊天、监控和审批——用于DeepSeek Harness的iLink网关+对话节点捆绑包 | [🔗](https://cordis.run/plugins/dsh-cowork-chatnode-wechat) |
 | [@loserfox/telegram](https://github.com/LoserFox/telegram) | Telegram Bot API 桥接插件：将 Telegram 聊天中继至 harness agent 会话（长轮询、按聊天隔离会话、HTML 格式化） | [🔗](https://cordis.run/plugins/loserfox-telegram) |
 | [@dsh-external/dsh-inspect](https://github.com/omdsh-dev/dsh-inspect) | 发现问题 → 修复交付 → 质量复查 的简单闭环插件：checkup（对抗式检查+红队验证）/ fix（根因→修复→验证）/ review（对抗式复查）三… | [🔗](https://cordis.run/plugins/dsh-external-dsh-inspect) |
 | [dsh-web-archive](https://github.com/renat3u/dsh-web-archive) | DSH Web 客户端插件：将会话中非正文的工具卡片（read/think/bash/...）收拢折叠为输入框上方一个可展开的 "Deep Sleepin… | [🔗](https://cordis.run/plugins/dsh-web-archive) |
@@ -319,8 +319,8 @@
 | [dsh-openai-codex-auth](https://github.com/yoke233/dsh-openai-codex-auth) | 用于DeepSeek Harness的OpenAI Codex OAuth登录插件 | [🔗](https://cordis.run/plugins/dsh-openai-codex-auth) |
 | [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) | dsh-superpowers：DeepSeek Harness 的 Superpowers（obra/superpowers）插件，包含软件开发方法论技… | [🔗](https://cordis.run/plugins/dsh-superpowers) |
 | [deepseek-manners](https://github.com/Moeblack/deepseek-manners) | 在每次发消息之后给可爱的鲸鱼娘说谢谢（默认「谢谢你，鲸鱼大人」），仅当轮生效 | [🔗](https://cordis.run/plugins/deepseek-manners) |
-| [@huanlin/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | 两级 DSH 工作区侧边栏，含全局最近会话与面包屑导航 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar) |
 | [codex-plugin-dsh](https://github.com/wingoo/codex-plugin-dsh) | DeepSeek Harness 的 Codex App Server 模型提供器插件 | [🔗](https://cordis.run/plugins/codex-plugin-dsh) |
+| [@huanlin/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | 两级 DSH 工作区侧边栏，含全局最近会话与面包屑导航 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar) |
 | [@huanlin/dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) | 提供 run_python 和 run_node 工具，支持配置解释器路径；设置卡片（通过 /interpreters/api HTTP 路由）让用户设定… | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-interpreters) |
 | [dsh-plugin-claude-bridge](https://github.com/YYTbit/dsh-plugin-claude-bridge) | 将 Claude Code 的记忆、技能和配置桥接到 DeepSeek Harness — 零迁移，完全兼容 | [🔗](https://cordis.run/plugins/dsh-plugin-claude-bridge) |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | BitFun 与 DSH ACP 交互对接插件：通过 Agent Client Protocol 将 BitFun agent（https://githu… | [🔗](https://cordis.run/plugins/dsh-acp-for-bitfun) |
