@@ -50,9 +50,9 @@
 | [@deepseek-ai/dsh-toolkit](https://github.com/omdsh-dev/dsh-toolkit) | DSH 零依赖工具集，将 time / encoding / json / calculator / csv / regex / markdown / d… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-toolkit) |
 | [@omdsh-dev/dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check) | DSH 插件健康检查器：扫描插件仓库，检查 manifest 协议、补丁格式、构建陷阱及 hub 注册问题，零依赖只读诊断 | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-plugin-check) |
 | [dsh-hdc-bridge](https://github.com/1na-ko/dsh-hdc-bridge) | DSH 原生的 HarmonyOS 开发助手插件：hdc 设备桥接，提供实时设备面板、官方优先的版本化 API 文档（SDK .d.ts + 离线内置核心… | [🔗](https://cordis.run/plugins/dsh-hdc-bridge) |
-| [@huanlin/dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) | DSH 插件：为 better-sidebar 提供无限自由画布，并支持与提供商无关的生成 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-aigc-canvas) |
 | [dsh-plugin-miliastra-toolbox](https://github.com/1475505/dsh-plugin-miliastra-toolbox) | DeepSeek Harness 插件：千星沙箱知识库（节点/指南/教程/FAQ）查询工具与技能 | [🔗](https://cordis.run/plugins/dsh-plugin-miliastra-toolbox) |
 | [@oh-my-dsh/stent-pack](https://github.com/omdsh-dev/fabric) | Fabric/Mixin 扩展工作区：基于 cordis-fabric 三件套的可安装配置包载体 | [🔗](https://cordis.run/plugins/cordis-fabric-bundle) |
+| [@huanlin/dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) | DSH 插件：为 better-sidebar 提供无限自由画布，并支持与提供商无关的生成 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-aigc-canvas) |
 | [dsh-deeptutor](https://github.com/TecFancy/dsh-deeptutor) | 用于DeepSeek Harness的DeepTutor桥接包：学习能力、知识库和笔记归档（HTTP/WS优先，CLI备用；自动适配本地/远程部署） | [🔗](https://cordis.run/plugins/dsh-deeptutor) |
 | [@dsh-external/dsh-better-browser](https://github.com/titanwings/dsh-better-browser) | DeepSeek Harness 的 Better Browser：通过 Kimi WebBridge 驱动用户真实浏览器，提供导航、快照、交互、截图、网… | [🔗](https://cordis.run/plugins/dsh-external-dsh-better-browser) |
 | [dsh-search-mcp](https://github.com/gxpppp/dsh-search-mcp) | 用搜索 MCP 服务器（Tavily / Brave / Exa / Perplexity / DuckDuckGo / 自定义）替换 dsh 的内置网络… | [🔗](https://cordis.run/plugins/dsh-search-mcp) |
@@ -180,8 +180,8 @@
 | [@nagi-ovo/dsh-ads](https://github.com/Nagi-ovo/dsh-ads) | DSH广告侵扰插件：本地化中文门户广告与英文诈骗广告戏仿，含虚假弹窗、大奖转盘、奖励式推理广告及假游戏动画 | [🔗](https://cordis.run/plugins/dsh-external-dsh-ads) |
 | [@nagi-ovo/dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) | DSH 内联可视化插件：可视化工具 + 内置技能，让模型把对话中的交互式 HTML 片段渲染为沙箱卡片（Codex /visualize 语义） | [🔗](https://cordis.run/plugins/dsh-external-dsh-visualize) |
 | [dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) | 将 Claude Code / Codex / ChatGPT / Cursor / Gemini / Reasonix / Pi Coding Agen… | [🔗](https://cordis.run/plugins/dsh-chat-import) |
-| [@oh-dsh/desktop](https://github.com/hust-open-atom-club/oh-dsh) | Oh-DSH：基于 DeepSeek Harness 的可安装桌面、Web 和 TUI 界面 | [🔗](https://cordis.run/plugins/oh-dsh-desktop) |
 | [@huiliyi37/dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui) | dsh-tianshu-tui：基于 dsh-base 配置的交互式 TUI 层，可作为插件安装（`dsh plugin --profile tui ad… | [🔗](https://cordis.run/plugins/huiliyi37-dsh-tianshu-tui) |
+| [@oh-dsh/desktop](https://github.com/hust-open-atom-club/oh-dsh) | Oh-DSH：基于 DeepSeek Harness 的可安装桌面、Web 和 TUI 界面 | [🔗](https://cordis.run/plugins/oh-dsh-desktop) |
 | [@zseven-w/dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) | DSH 的 OpenPencil 插件，提供精确的多帧预览、交互式画布和受管理的编辑器工作台 | [🔗](https://cordis.run/plugins/zseven-w-dsh-openpencil) |
 | [@openmaic/dsh-openmaic](https://github.com/THU-MAIC/dsh-openmaic) | OpenMAIC for DeepSeek Harness：创建课堂，渲染幻灯片、交互组件和教学卡片，外加苏格拉底式教学技能 | [🔗](https://cordis.run/plugins/openmaic-dsh-openmaic) |
 | [@yejiming/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) | dsh Web GUI 的 Data Agent：会话级数据库连接（MySQL/PostgreSQL/SQLite）、sqlcmd 工具、data-age… | [🔗](https://cordis.run/plugins/deepseek-ai-dsh-data-agent) |
@@ -317,8 +317,8 @@
 | [dsh-provider-model-configurator](https://github.com/LiangYin233/dsh-model-config-sync) | DeepSeek Harness 的提供商模型配置器：跨所有已配置的提供商查看、创建、编辑、复制和删除模型条目（上下文窗口、最大输出、模态、推理力度），并… | [🔗](https://cordis.run/plugins/dsh-model-config-sync) |
 | [dsh-balance-meter](https://github.com/Ghost011118/dsh-balance-meter) | dsh 网页界面的 DeepSeek 账户余额与用量读取器：调用官方 Get User Balance 接口，在页面上显示当前剩余余额和消费情况 | [🔗](https://cordis.run/plugins/dsh-balance-meter) |
 | [dsh-openai-codex-auth](https://github.com/yoke233/dsh-openai-codex-auth) | 用于DeepSeek Harness的OpenAI Codex OAuth登录插件 | [🔗](https://cordis.run/plugins/dsh-openai-codex-auth) |
-| [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) | dsh-superpowers：DeepSeek Harness 的 Superpowers（obra/superpowers）插件，包含软件开发方法论技… | [🔗](https://cordis.run/plugins/dsh-superpowers) |
 | [deepseek-manners](https://github.com/Moeblack/deepseek-manners) | 在每次发消息之后给可爱的鲸鱼娘说谢谢（默认「谢谢你，鲸鱼大人」），仅当轮生效 | [🔗](https://cordis.run/plugins/deepseek-manners) |
+| [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) | dsh-superpowers：DeepSeek Harness 的 Superpowers（obra/superpowers）插件，包含软件开发方法论技… | [🔗](https://cordis.run/plugins/dsh-superpowers) |
 | [codex-plugin-dsh](https://github.com/wingoo/codex-plugin-dsh) | DeepSeek Harness 的 Codex App Server 模型提供器插件 | [🔗](https://cordis.run/plugins/codex-plugin-dsh) |
 | [@huanlin/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | 两级 DSH 工作区侧边栏，含全局最近会话与面包屑导航 | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-ya-workspace-sidebar) |
 | [@huanlin/dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) | 提供 run_python 和 run_node 工具，支持配置解释器路径；设置卡片（通过 /interpreters/api HTTP 路由）让用户设定… | [🔗](https://cordis.run/plugins/huanlin-dsh-plugin-interpreters) |
